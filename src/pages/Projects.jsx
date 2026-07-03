@@ -29,6 +29,7 @@ import { GoArrowUpRight } from "react-icons/go";
 import { Fancybox } from "@fancyapps/ui";
 import { CountUp } from "use-count-up";
 import "@fancyapps/ui/dist/fancybox/fancybox.css";
+import Topbar from "../components/Topbar";
 
 const Projects = () => {
   const { layout } = useContext(LayoutChangeContext);
@@ -307,26 +308,7 @@ const Projects = () => {
   return (
     <div className="analytics-main-bg">
       <div className={`${layout === "horizontal" ? "container" : ""}`}>
-        <div
-          className={`d-flex justify-content-between flex-lg-row gap-2 gap-lg-0 px-4 pages-1-section align-items-center py-2 ${
-            layout === "horizontal" ? "" : "shadow-sm"
-          }`}
-          style={{
-            backgroundColor: layout === "horizontal" ? "transparent" : "",
-          }}
-        >
-          <p className="mb-0 fw-semibold analytic-text-1-sec">PROJECTS</p>
-          <div
-            className="d-flex algin-items-center gap-2"
-            style={{ fontSize: "13.8px" }}
-          >
-            <p className="mb-0 d-n-t">Dashboard</p>
-            <p className="mb-0 a-s-1-l-t">
-              <MdOutlineKeyboardArrowRight />
-            </p>
-            <p className="mb-0 a-s-1-l-t">Projects</p>
-          </div>
-        </div>
+        <Topbar heading={"PROJECTS"} last={"Projects"}/>
         <div className="d-flex gap-4 flex-wrap py-4 px-4">
           {projects_data_1.map((item) => {
             return (
@@ -715,7 +697,7 @@ const Projects = () => {
           </div>
         </div>
         <div className="d-flex flex-wrap gap-4 px-4 pb-4">
-          <div className="takreeban-bg py-2 shadow-sm rounded-1 liusvma">
+          <div className="takreeban-bg py-2 shadow-sm rounded-1 liusvma au0rfna">
             <div className="d-flex align-items-center justify-content-between border-e9ebec px-3 pb-3 py-2">
               <h6 className="mb-0 source-chart-h6">Team Members</h6>
               <div style={{ fontSize: "13.2px", color: "#878a99" }}>
@@ -802,7 +784,7 @@ const Projects = () => {
               </table>
             </div>
           </div>
-          <div className="takreeban-bg pt-2 pb-3 shadow-sm rounded-1 liusvma">
+          <div className="takreeban-bg pt-2 pb-3 shadow-sm rounded-1 liusvma aunabvail">
             <div className="d-flex align-items-center justify-content-between border-e9ebec px-3 pb-3 py-2">
               <h6 className="mb-0 source-chart-h6">Chat</h6>
               <div style={{ fontSize: "13.2px", color: "#878a99" }}>
@@ -993,7 +975,7 @@ const Projects = () => {
               </button>
             </div>
           </div>
-          <div className="takreeban-bg pt-2 pb-3 shadow-sm rounded-1 liusvma">
+          <div className="takreeban-bg pt-2 pb-3 shadow-sm rounded-1 liusvma aunabvail">
             <div className="d-flex align-items-center justify-content-between border-e9ebec px-3 pb-3 py-2">
               <h6 className="mb-0 source-chart-h6">Projects Status</h6>
               <div style={{ fontSize: "13.2px", color: "#878a99" }}>

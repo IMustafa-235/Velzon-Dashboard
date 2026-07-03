@@ -1,7 +1,15 @@
+@media(min-width: 577px) and (max-width:991px) {
+  .home-sec-2-items{
+    width: 48.5%;
+  }
+}
 @media(max-width:991px){
     .shopping-number{
         top: -5%;
         right:-2%;
+      }
+      .it82fagh{
+        margin-top: 70px;
       }
       .cart-number{
         top: -5%;
@@ -117,9 +125,7 @@
         right: 2%;
         top: 90%;
       }
-      .home-sec-2-items{
-        width: 265px;
-      }
+    
       .chart-second-div-item{
         width: 50%;
       }
@@ -181,13 +187,17 @@
       .closing-deals-table tbody td {
         padding: 10px 12px;
       }
-      .projects-my-task-table, .liusvma, .mfajfa, .blog-sec1-p1, .fafjaf0a, .blog_sec1_p2, .mfajajvm, .nfafajoa, .uaafafoa{
-        width: 100%;
+      .projects-my-task-table, .liusvma, .mfajfa, .blog-sec1-p1, .fafjaf0a, .blog_sec1_p2, .mfajajvm, .nfafajoa, .uaafafoa, .naJFA9, .JFOAlmf, .fjamaafvna, .fghafaha, .amsfOAMF, .faf39JSO, .omfamaf9iwqks, .jaf33FJ, .flna, .kjfa1jf, .nft_item_sec-1_p1, .nft_item_sec-1_p2, .nft_item_sec-1_p2, .ajfoi32ikf, .afq014ka, .ajfajf19, .ajf94j, .afj09u1mfa, .a951afkj1, .jfak189rj, .apjfa81j, .ajf921jfa, .uarnafa, .iqprnsvaf, .qurvkaru, .utqjagaghhag, .aoiurnva9vn, .pahaajf, .shgy9s, .w-100-percent{
+        width: 100% !important;
+      }
+      .nav_scroll{
+        overflow-y: auto;
+      }
+      .parts-of-pages-profile-content{
+        position: static;
+        margin-top: 0px;
       }
 }
-
-    
-
 @media(min-width:992px){
   .logo-parent{
       display: flex;
@@ -198,12 +208,36 @@
   .pages-1-section{
     border-top: 1px solid var(--primary-analytic-sec-1-border-top);
   }
-  .crm-box-1, .three-boxes-border{
+  .crm-box-1, .three-boxes-border, .uatzlkvaj{
     border-right: 1px solid var(--primary-e9ebec);
  }
  .crm-last-chart{
   width: 100%;
  }
+ .fghafaha{
+  border-right: 0.10px solid var(--primary-e9ebec) !important;
+ }
+ .nft_item_sec-1_p1{
+  position: sticky;
+ }
+ .asfjk19jfa{
+  border-right: 1px solid var(--primary-e9ebec);
+}
+.ajfvmao1ijf{
+  height: 310px;
+}
+.iqprnsvaf{
+  width: 48%;
+}
+.qurvkaru{
+  width: 50%;
+}
+.pahaajf{
+  width: 48.6%;
+}
+.shgy9s{
+  width: 31.8%;
+}
 }
 @media(max-width:576px){
   .cart-box {
@@ -225,18 +259,35 @@
   .second_chat_msg{
     width: 150px;
   }
-}
-@media(min-width:540px){
-  .crm-box-1, .three-boxes-border{
-    border-right: 1px solid var(--primary-e9ebec);
- }
+  .home-sec-2-items{
+    width: 100%;
+  }
+  .closing-deals-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+  }
+
+  .closing-deals-select {
+    width: 100%;
+  }
+  .ofa9jaf{
+    display: none;
+   }
+   .aufa19j1fva{
+    margin-left: 15px;
+   }
+   .liotega{
+    width: 100%;
+   }
+   .vlkjsayaf{
+    flex-direction: column;
+    gap: 10px;
+   }
 }
 @media(max-width:539px){
   .crm-box-1, .three-boxes-border{
     border-bottom: 1px solid var(--primary-e9ebec);
- }
- .crm-pages-s2-boxes{
-  width: 100%;
  }
  .crm-charts, .crm-last-chart{
   width: 100%;
@@ -244,8 +295,13 @@
  .tasks-para{
   max-width: 140px;
 }
-.project-sec1-boxes{
-  width:100% ;
+.paokfja{
+  flex-direction: column;
+  align-items: start !important;
+}
+.aurnva{
+  flex-direction: column;
+  
 }
 }
 @media(max-width:320px){
@@ -263,23 +319,18 @@
   margin-left: 0px;
   margin-top: 0px;
   }
+  .auprmf{
+    flex-direction: column;
+  }
 .nafacmofm{
   width: 40px;
 }
 .fanhfOJA{
   width: 50px;
 }
+.nft-collection-input{
+  width: 50%;
 }
-@media (max-width: 576px) {
-  .closing-deals-header {
-    flex-direction: column;
-    align-items: flex-start;
-    gap: 10px;
-  }
-
-  .closing-deals-select {
-    width: 100%;
-  }
 }
 @media (max-width: 768px){
 
@@ -296,5 +347,154 @@
   .usc-event-time{
     min-width:auto;
     font-size:13px;
+  }
+  .aiurkafjaai, .aoitvnjajf, .auircmzuar, .crm-pages-s2-boxes, .fja, .ajfmvaairmf{
+    width: 100%;
+  }
+ 
+  .apoumvaj{
+    width: 120px;
+  }
+}
+@media(min-width:540px){
+  .crm-box-1, .three-boxes-border{
+    border-right: 1px solid var(--primary-e9ebec);
+ }
+}
+@media(max-width:424px){
+  .mfajfama{
+    gap: 100px;
+  }
+  .a295lkmv{
+    text-wrap: nowrap;
+  }
+}
+@media(min-width: 992px) and (max-width: 1199px){
+.home-sec-2-items{
+  width: 49%;
+}
+}
+@media(min-width: 992px) and (max-width: 1016px){
+  .home-sec-2-items{
+    width: 48.5%;
+  }
+}
+@media(min-width: 768px){
+  .fja{
+    width: 48%;
+  }
+}
+@media(min-width: 992px) and (max-width: 1400px){
+  .njff{
+    width: 100%;
+  }
+  .jf-fa, .ff-af{
+    width: 48.9%;
+  }
+  .auriamaj{
+    width: 100%;
+  }
+  .aurnvaunavn, .atajfnaf {
+    width: 49%;
+  }
+  .crm-pages-s2-boxes{
+    width: 243px;
+  }
+  .crm-last-chart{
+    width: 100%;
+  }
+  .deals-status, .projects-my-task-table, .au0rfna, .my-tasks, .closing-deals-card, .utqjagaghhag, .aoiurnva9vn {
+    width: 100%;
+  }
+  .aunabvail{
+    width: 48.5%;
+  }
+  .flna{
+    width: 100%;
+  }
+  .kjfa1jf{
+    width: 48.5%;
+  }
+  .auircmzuar{
+    width: 48%;
+  }
+  .oiuagtnvap{
+    flex-direction: column !important;
+  }
+  .parts-of-pages-profile-content{
+    margin-top: 20px;
+    padding-bottom: 40px !important;
+  }
+}
+@media(min-width: 768px) and (max-width: 992px) {
+  .crm-pages-s2-boxes{
+    width: 243px;
+  }
+  .auircmzuar{
+    width: 48%;
+  }
+  .ajfmvaairmf{
+    width: 48%;
+  }
+  .aoitvnjajf{
+    width: 48%;
+  }
+}
+@media (max-width: 1200px){
+  .project-sec1-boxes{
+    width: 100%;
+  }
+  .oajfALKF{
+    width: 100%;
+  }
+  .aiufafnafapj{
+    flex-direction: column;
+  }
+}
+@media(max-width: 1442px){
+  .aoitjvk{
+    flex-direction: column;
+  }
+  .naJFA9{
+    width: 100%;
+  }
+  .uairkjvzjUF{
+    width: 100%;
+  }
+  .faf39JSO{
+    width: 100%;
+  }
+}
+@media(min-width: 992px) and (max-width: 1200px){
+  .JFOAlmf{
+    width: 100%;
+  }
+  .aoitvnjajf{
+    width: 31%;
+  }
+}
+@media(min-width:768px) and (max-width:1200px){
+  .aiurkafjaai{
+    width: 48%;
+  }
+}
+@media(min-width:497px) and (max-width:768px){
+  .profile-page-bg-img{
+    height: auto !important;
+  }
+}
+@media(max-width: 520px){
+  .aurfauamvaafaj{
+    gap: 30px !important;
+  }
+}
+@media(min-width:576px ) and (max-width: 1400px){
+  .liotega{
+    width: 47.7%;
+  }
+}
+@media(max-width:1400px){
+  .uiotakjv{
+    width: 100%;
   }
 }

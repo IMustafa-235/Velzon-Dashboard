@@ -34,9 +34,8 @@ import avater_4 from "./../assets/ping-imgg.jpg";
 import avater_5 from "./../assets/n_m_3.png";
 import { LayoutChangeContext } from "../context/LayoutChange";
 import { CountUp } from "use-count-up";
-import LocationMap from "./../components/SalesByLocationMap"
 
-const Home = ({ themeSwitch, setThemeSwitch }) => {
+const Home = () => {
   const [calendar, setCalendar] = useState(false);
   const { layout } = useContext(LayoutChangeContext);
   const [selectedDate, setSelectedDate] = useState(dayjs());
@@ -436,10 +435,11 @@ const Home = ({ themeSwitch, setThemeSwitch }) => {
                     isCounting
                     end={parseFloat(item.third.replace(/[^0-9.]/g, ""))}
                     duration={2.5}
-                    decimalPlaces={
-                      parseFloat(item.third.replace(/[^0-9.]/g, "")) % 1 !== 0
-                        ? 2
-                        : 0
+                    formatter={(value) =>
+                      Number(value).toLocaleString("en-US", {
+                        minimumFractionDigits: 0,
+                        maximumFractionDigits: 2,
+                      })
                     }
                   />
 
@@ -522,7 +522,7 @@ const Home = ({ themeSwitch, setThemeSwitch }) => {
                 </button>
               </div>
               <div className="map px-2 d-none d-lg-block">
-                <LocationMap/>
+                
               </div>
               <div className="mt-3 d-flex flex-column justify-content-center gap-3 pb-3">
                 <div className="d-flex flex-column justify-content-center gap-2 px-3">
@@ -594,7 +594,7 @@ const Home = ({ themeSwitch, setThemeSwitch }) => {
         </div>
 
         <div className="mt-4 pb-b-sp px-4">
-          <div className="d-flex gap-3 flex-column flex-lg-row">
+          <div className="d-flex gap-4 flex-column flex-lg-row">
             <div className="best-selling-products-parent rounded-2 shadow-sm py-3 position-relative">
               <div className="d-flex align-items-center justify-content-between px-3 pb-3 border-e9ebec">
                 <h6 className="mb-0 best-selling-h6">Best Selling Products</h6>
@@ -732,7 +732,7 @@ const Home = ({ themeSwitch, setThemeSwitch }) => {
                         </div>
                       </div>
                       <div
-                        className="d-flex flex-column justify-content-center gap-1 flex-shrink-0"
+                        className="d-flex flex-column justify-content-center gap-1 flex-shrink-0 aufa19j1fva"
                         style={{ width: "60px" }}
                       >
                         <p
@@ -890,7 +890,7 @@ const Home = ({ themeSwitch, setThemeSwitch }) => {
                         </div>
                       </div>
                       <div
-                        className="d-flex align-items-center gap-1 flex-shrink-0 gap-2"
+                        className="d-flex align-items-center gap-1 flex-shrink-0 gap-2 aufa19j1fva"
                         style={{ width: "60px" }}
                       >
                         <p
@@ -1047,26 +1047,8 @@ const Home = ({ themeSwitch, setThemeSwitch }) => {
                           <td className="recent-order-names">{item.vendor}</td>
 
                           <td>
-                            <span
-                              className="status-badge"
-                              style={{
-                                backgroundColor:
-                                  item.status === "Paid"
-                                    ? "#daf4f0"
-                                    : item.status === "Unpaid"
-                                    ? "#fde8e4"
-                                    : item.status === "Pending"
-                                    ? "#fef4e4"
-                                    : "transparent",
-                                color:
-                                  item.status === "Paid"
-                                    ? "#45b39c"
-                                    : item.status === "Unpaid"
-                                    ? "#f06548"
-                                    : item.status === "Pending"
-                                    ? "#f7b84b"
-                                    : "transparent",
-                              }}
+                          <span
+                              className={`status-badge ${item.status === "Paid" ? "fkpajf" : item.status ==="Pending"? "introcall-status" : "oganga"}`}
                             >
                               {item.status}
                             </span>

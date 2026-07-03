@@ -758,7 +758,7 @@ const Navbar = ({
               </div>
             </div>
             <div
-              className={`notification-body ${
+              className={`notification-body products_scrollbar ${
                 notificationMessagesBtn ? "d-block" : "d-none"
               }`}
             >
@@ -888,7 +888,7 @@ const Navbar = ({
         </div>
       </nav>
 
-      <nav className="small-screen-nav d-block d-lg-none py-3 px-2">
+      <nav className="small-screen-nav d-block d-lg-none py-3 px-4">
         <div className="d-flex align-items-center justify-content-between">
           <div>
             <FaArrowRightLong

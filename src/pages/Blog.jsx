@@ -28,6 +28,7 @@ import recent_article_img_no_3 from "./../assets/recent_article_img_no_3.jpg"
 import recent_article_img_no_4 from "./../assets/recent_article_img_no_4.jpg"
 import recent_article_img_no_5 from "./../assets/recent_article_img_no_5.jpg"
 import img_1 from "./../assets/avatar-1.jpg"
+import Topbar from '../components/Topbar';
 
 
 const Blog = () => {
@@ -222,26 +223,7 @@ const Blog = () => {
   return (
     <div className='analytics-main-bg'>
       <div className={`${layout === "horizontal" ? "container" : ""}`}>
-      <div
-          className={`d-flex justify-content-between flex-lg-row gap-2 gap-lg-0 px-4 pages-1-section align-items-center py-2 ${
-            layout === "horizontal" ? "" : "shadow-sm"
-          }`}
-          style={{
-            backgroundColor: layout === "horizontal" ? "transparent" : "",
-          }}
-        >
-          <p className="mb-0 fw-semibold analytic-text-1-sec">BLOG</p>
-          <div
-            className="d-flex algin-items-center gap-2"
-            style={{ fontSize: "13.8px" }}
-          >
-            <p className="mb-0 d-n-t">Dashboard</p>
-            <p className="mb-0 a-s-1-l-t">
-              <MdOutlineKeyboardArrowRight />
-            </p>
-            <p className="mb-0 a-s-1-l-t">Blog</p>
-          </div>
-        </div>
+      <Topbar heading={"BLOG"} last={"Blog"}/>
         <div className='d-flex py-4 px-4 gap-4 flex-column flex-lg-row'>
             <div className='d-flex flex-column justify-content-center gap-4 blog-sec1-p1'>
                 <div className='d-flex gap-4 flex-column flex-lg-row'>
@@ -438,7 +420,7 @@ const Blog = () => {
                 </div>
               </div>
             </div>
-            <div className=" py-3 amffpa rounded-1">
+            <div className=" py-3 amffpa rounded-1 takreeban-bg">
             <div className="d-flex align-items-center justify-content-between border-e9ebec px-3 pb-3">
               <h6 className="mb-0 source-chart-h6">Used Device</h6>
               <TbDotsVertical color="#8b8a99" size={17} />

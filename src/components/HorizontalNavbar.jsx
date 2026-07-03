@@ -293,7 +293,7 @@ const HorizontalNavbar = ({ toggleFullScreen, toggleTheme, themeSwitch }) => {
        <div className=" horizontal-nav-border-bottom">
        <div
             className="d-flex container
-             justify-content-between align-items-center flex-column flex-lg-row "
+             justify-content-between align-items-center flex-column flex-lg-row py-2"
           >
             <div className="d-flex  align-items-center gap-5 nav-first-child px-4">
               <div className={`${themeSwitch? "d-none" : "d-block"}`}>
@@ -394,7 +394,7 @@ const HorizontalNavbar = ({ toggleFullScreen, toggleTheme, themeSwitch }) => {
                   2
                 </div>
               </div>
-              <div
+              {/* <div
                 onClick={(e) => {
                   e.stopPropagation();
                   setAppBox(false);
@@ -415,7 +415,10 @@ const HorizontalNavbar = ({ toggleFullScreen, toggleTheme, themeSwitch }) => {
                     Founder
                   </p>
                 </div>
-              </div>
+              </div> */}
+              <Link to={"/signin"}>
+                <button className="nav-login-btn">Login</button>
+              </Link>
             </div>
           </div>
        </div>
@@ -1024,7 +1027,7 @@ const HorizontalNavbar = ({ toggleFullScreen, toggleTheme, themeSwitch }) => {
                 2
               </div>
             </div>
-            <div
+            {/* <div
               onClick={(e) => {
                 e.stopPropagation();
                 setAppBox(false);
@@ -1036,7 +1039,10 @@ const HorizontalNavbar = ({ toggleFullScreen, toggleTheme, themeSwitch }) => {
               }}
             >
               <img src={avater_1} width={34} className="rounded-5" alt="" />
-            </div>
+            </div> */}
+            <Link to={"/signin"}>
+                <button className="nav-login-btn">Login</button>
+              </Link>
           </div>
         </div>
         <div className={`${flagBox ? "d-block" : "d-none"}`}>
@@ -1437,7 +1443,7 @@ const HorizontalNavbar = ({ toggleFullScreen, toggleTheme, themeSwitch }) => {
             </div>
           </div>
         </div>
-        <div className={`${profileBox ? "d-block" : "d-none"}`}>
+        {/* <div className={`${profileBox ? "d-block" : "d-none"}`}>
           <div className="profile-box py-3 shadow rounded-3">
             <p
               className="px-3"
@@ -1496,7 +1502,7 @@ const HorizontalNavbar = ({ toggleFullScreen, toggleTheme, themeSwitch }) => {
               })}
             </div>
           </div>
-        </div>
+        </div> */}
         <div className={`${navSearch ? "d-block" : "d-none"}`}>
           <div
             className="d-flex align-items-center justify-content-center shadow rounded-1 position-relative"

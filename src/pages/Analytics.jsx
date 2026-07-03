@@ -1,5 +1,4 @@
 import React, { useState, useEffect, useContext } from "react";
-import { MdOutlineKeyboardArrowRight } from "react-icons/md";
 import { BiError } from "react-icons/bi";
 import user_illustrate from "./../assets/user-illustarator-2.png";
 import { TbUsers } from "react-icons/tb";
@@ -19,6 +18,8 @@ import fpok from "./../assets/fpok.png";
 import LiveUserMap from "./../components/LiveUserMap";
 import { LayoutChangeContext } from "../context/LayoutChange";
 import { CountUp } from "use-count-up";
+import Topbar from "../components/Topbar";
+import { Link } from "react-router-dom";
 
 const Analytics = () => {
   const { layout } = useContext(LayoutChangeContext);
@@ -235,20 +236,7 @@ const Analytics = () => {
   return (
     <div className="analytics-main-bg">
       <div className={`${layout === "horizontal" ? "container" : ""}`}>
-      <div className={`d-flex justify-content-between flex-lg-row gap-2 gap-lg-0 px-4 pages-1-section align-items-center py-2 ${layout === "horizontal" ? "" : "shadow-sm"}`}
-      style={{backgroundColor: layout === "horizontal" ? "transparent" : ""}}>
-        <p className="mb-0 fw-semibold analytic-text-1-sec">Analytics</p>
-        <div
-          className="d-flex algin-items-center gap-2"
-          style={{ fontSize: "13.8px" }}
-        >
-          <p className="mb-0 d-n-t">Dashboard</p>
-          <p className="mb-0 a-s-1-l-t">
-            <MdOutlineKeyboardArrowRight />
-          </p>
-          <p className="mb-0 a-s-1-l-t">Analytics</p>
-        </div>
-      </div>
+        <Topbar heading={"ANALYTICS"} last={"Analytics"} />
         <div
           className={`d-flex pt-4 px-4 align-items-start flex-wrap flex-lg-row ${
             layout === "horizontal" ? "justify-content-between" : "gap-3"
@@ -281,9 +269,11 @@ const Analytics = () => {
                   Plan’{" "}
                 </p>
                 <div className="d-flex justify-content-between mt-3 align-items-center flex-column flex-lg-row gap-3 gap-lg-0">
+                  <Link to="/pages-pricing">
                   <button className="px-3 upgrade-acc-btn rounded-2">
                     Upgrade Account!
                   </button>
+                  </Link>
                   <img src={user_illustrate} className="" width={122} alt="" />
                 </div>
               </div>
@@ -314,7 +304,22 @@ const Analytics = () => {
                       {item.nums.startsWith("$") && "$"}
 
                       {item.nums.includes("m") && item.nums.includes("sec") ? (
-                        item.nums
+                        <>
+                          <CountUp
+                            isCounting
+                            end={parseInt(item.nums.split("m")[0])}
+                            duration={2.5}
+                          />
+                          m{" "}
+                          <CountUp
+                            isCounting
+                            end={parseInt(
+                              item.nums.split("m")[1].replace("sec", "").trim()
+                            )}
+                            duration={2.5}
+                          />
+                          sec
+                        </>
                       ) : (
                         <>
                           <CountUp
@@ -425,7 +430,7 @@ const Analytics = () => {
           </div>
         </div>
         <div className="px-4">
-          <div className="py-4 d-flex align-items-center gap-4 flex-column flex-lg-row">
+          <div className="py-4 d-flex align-items-start gap-4 flex-column flex-lg-row">
             <div className="analytic-chart-parent rounded-2 h-100 shadow-sm">
               <div className="d-flex align-items-center justify-content-between p-3">
                 <h6 className="mb-0 revenue-text">Audiences Metrics</h6>
@@ -501,7 +506,7 @@ const Analytics = () => {
           </div>
         </div>
         <div className="d-flex flex-wrap px-4 pb-4 gap-3">
-          <div className="analytics-ls-item py-3 amffpa rounded-1">
+          <div className="analytics-ls-item py-3 takreeban-bg rounded-1 auriamaj">
             <div className="d-flex align-items-center justify-content-between border-e9ebec px-3 pb-3">
               <h6 className="mb-0 source-chart-h6">Users by Device</h6>
               <TbDotsVertical color="#8b8a99" size={17} />
@@ -510,7 +515,7 @@ const Analytics = () => {
               <UseByDeviceChart />
             </div>
           </div>
-          <div className="analytics-ls-item amffpa rounded-1 py-3">
+          <div className="analytics-ls-item takreeban-bg aurnvaunavn rounded-1 py-3">
             <div className="d-flex align-items-center justify-content-between px-3 b-a pb-2">
               <p className="mb-0">Top Referrals Pages</p>
               <button className="export-report-btn rounded-1">
@@ -647,7 +652,7 @@ const Analytics = () => {
               Show All
             </p>
           </div>
-          <div className="analytics-ls-item amffpa rounded-1 py-3 overflow-x-auto">
+          <div className="analytics-ls-item takreeban-bg atajfnaf rounded-1 py-3 overflow-x-auto">
             <div className="d-flex align-items-center justify-content-between border-e9ebec px-3 pb-3">
               <h6 className="mb-0 source-chart-h6">Top Pages</h6>
               <TbDotsVertical color="#8b8a99" size={17} />

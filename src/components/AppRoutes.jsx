@@ -10,6 +10,16 @@ import SignIn from "./../pages/Authentication/SignIn";
 import SignUp from "./../pages/Authentication/SignUp";
 import Projects from "../pages/Projects";
 import Blog from "../pages/Blog";
+import Nft from "../pages/Nft";
+import Nft_Item_Details from "../pages/Nft_Item_Details";
+import Nft_Collection from "../pages/Nft_Collection";
+import Job from "../pages/Job";
+import Job_Candidate_Lists from "../pages/Job_Candidate_Lists";
+import Pages_Pricing from "../pages/Pages_Pricing";
+import Nft_Creators from "../pages/Nft_Creators";
+import Pages_Profile from "../pages/Pages_Profile";
+import Pages_Profile_Settings from "../pages/Pages_Profile_Settings";
+import Crypto from "../pages/Crypto";
 
 const AppRoutes = () => {
   return (
@@ -23,6 +33,16 @@ const AppRoutes = () => {
             <Route path="/crm" element={<Crm />} />
             <Route path="/projects" element={<Projects />} />
             <Route path="/blog" element={<Blog />} />
+            <Route path="/nft" element={<Nft />} />
+            <Route path="/nft-item-details" element={<Nft_Item_Details />} />
+            <Route path="/nft-collection" element={<Nft_Collection />} />
+            <Route path="/job" element={<Job />} />
+            <Route path="/job-candidate-lists" element={<Job_Candidate_Lists />} />
+            <Route path="/pages-pricing" element={<Pages_Pricing />} />
+            <Route path="/nft-creators" element={<Nft_Creators />} />
+            <Route path="/pages-profile" element={<Pages_Profile />} />
+            <Route path="/pages-profile-settings" element={<Pages_Profile_Settings />} />
+            <Route path="/crypto" element={<Crypto />} />
           </Route>
           <Route path="/signin" element={<SignIn />} />
           <Route path="/signup" element={<SignUp />} />

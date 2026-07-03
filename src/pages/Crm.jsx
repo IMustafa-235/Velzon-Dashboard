@@ -24,6 +24,7 @@ import { RiArrowLeftLongLine } from "react-icons/ri";
 import { RiArrowRightLongLine } from "react-icons/ri";
 import { LayoutChangeContext } from "../context/LayoutChange";
 import { CountUp } from "use-count-up";
+import Topbar from "../components/Topbar";
 const Crm = () => {
   const { layout } = useContext(LayoutChangeContext);
   const crm_first_data = [
@@ -248,26 +249,7 @@ const Crm = () => {
   return (
     <div className="analytics-main-bg">
       <div className={`${layout === "horizontal" ? "container" : ""}`}>
-        <div
-          className={`d-flex justify-content-between flex-lg-row gap-2 gap-lg-0 px-4 pages-1-section align-items-center py-2 ${
-            layout === "horizontal" ? "" : "shadow-sm"
-          }`}
-          style={{
-            backgroundColor: layout === "horizontal" ? "transparent" : "",
-          }}
-        >
-          <p className="mb-0 fw-semibold analytic-text-1-sec">CRM</p>
-          <div
-            className="d-flex algin-items-center gap-2"
-            style={{ fontSize: "13.8px" }}
-          >
-            <p className="mb-0 d-n-t">Dashboard</p>
-            <p className="mb-0 a-s-1-l-t">
-              <MdOutlineKeyboardArrowRight />
-            </p>
-            <p className="mb-0 a-s-1-l-t">Crm</p>
-          </div>
-        </div>
+        <Topbar heading={"CRM"} last={"CRM"}/>
         <div className="d-flex flex-wrap px-4 py-4">
           {crm_first_data.map((item) => {
             return (
@@ -350,11 +332,9 @@ const Crm = () => {
             );
           })}
         </div>
-        <div className="container-fluid px-4">
-          <div className="row g-4 pb-4">
-            <div className="col-12 col-lg-6">
-              <div className="row g-4">
-                <div className="col-12 col-md-6">
+        <div className="px-4">
+          <div className="d-flex flex-column flex-lg-row gap-4 pb-4">
+                <div className="uarnafa">
                   <div className="crm-charts takreeban-bg rounded-1 shadow-sm shadow-sm">
                     <div className="py-3 px-3 d-flex align-items-center justify-content-between fapfa">
                       <h6
@@ -377,7 +357,7 @@ const Crm = () => {
                     </div>
                   </div>
                 </div>
-                <div className="col-12 col-md-6">
+                <div className="uarnafa">
                   <div className="crm-charts takreeban-bg rounded-1 shadow-sm ">
                     <div className="py-3 px-3 d-flex align-items-center justify-content-between fapfa">
                       <h6
@@ -400,10 +380,7 @@ const Crm = () => {
                     </div>
                   </div>
                 </div>
-              </div>
-            </div>
 
-            <div className="col-12 col-lg-6">
               <div className="crm-last-chart takreeban-bg rounded-1 shadow-sm shadow-sm">
                 <div className="py-3 px-3 d-flex align-items-center justify-content-between fapfa">
                   <h6 className="mb-0 sales-h6" style={{ fontSize: "15px" }}>
@@ -438,7 +415,6 @@ const Crm = () => {
                   <BalanceOverviewChart />
                 </div>
               </div>
-            </div>
           </div>
         </div>
         <div className="d-flex flex-wrap px-3 pb-4 gap-4">
