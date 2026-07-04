@@ -94,12 +94,7 @@ const ApexChart = () => {
   };
 
   return (
-    <ReactApexChart
-      options={options}
-      series={series}
-      type="bar"
-      height={280}
-    />
+    <ReactApexChart options={options} series={series} type="bar" height={280} />
   );
 };
 

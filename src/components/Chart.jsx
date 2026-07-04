@@ -97,7 +97,7 @@ const ApexChart = () => {
       strokeDashArray: 3,
       yaxis: {
         lines: {
-          show: false, 
+          show: false,
         },
       },
       xaxis: {
@@ -111,11 +111,11 @@ const ApexChart = () => {
       position: "bottom",
       horizontalAlign: "center",
       fontSize: "13.5px",
-    
+
       labels: {
         colors: "#878a99",
       },
-    
+
       markers: {
         width: 10,
         height: 10,
@@ -123,12 +123,12 @@ const ApexChart = () => {
         strokeColor: "transparent",
         offsetX: -2,
       },
-    
+
       itemMargin: {
         horizontal: 12,
         vertical: 10,
       },
-    
+
       offsetY: 10,
     },
 
@@ -142,22 +142,16 @@ const ApexChart = () => {
     },
   };
 
-
   return (
     <div className="px-2">
       <style>
-      {`
+        {`
     .apexcharts-text tspan {
       fill: #878a99 !important;
     }
   `}
       </style>
-      <Chart
-        options={options}
-        series={series}
-        type="line"
-        height={300}
-      />
+      <Chart options={options} series={series} type="line" height={300} />
     </div>
   );
 };

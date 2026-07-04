@@ -28,29 +28,29 @@ const ApexChart = () => {
         bar: {
           horizontal: true,
           borderRadius: 5,
-      
+
           // 👇 bar size
           barHeight: "65%",
-      
+
           // 👇 labels outside
           dataLabels: {
             position: "top",
           },
         },
       },
-      
+
       dataLabels: {
         enabled: true,
-      
+
         // 👇 number bar ke end ke baad
         offsetX: 12,
-      
+
         style: {
           colors: ["#adb5cc"],
           fontSize: "12px",
           fontWeight: 600,
         },
-      
+
         formatter: (val) => val,
       },
 
@@ -127,12 +127,12 @@ const ApexChart = () => {
 
   return (
     <div style={{ width: "100%" }}>
-<ReactApexChart
-  options={chartData.options}
-  series={chartData.series}
-  type="bar"
-  height={442}
-/>
+      <ReactApexChart
+        options={chartData.options}
+        series={chartData.series}
+        type="bar"
+        height={442}
+      />
     </div>
   );
 };

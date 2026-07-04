@@ -101,8 +101,8 @@ const Nft_Collection = () => {
           <div className="p-4">
             <div className="d-flex align-items-center justify-content-between flex-wrap gap-3">
               <p
-                className="mb-0 home-sec-2-box-h5"
-                style={{ fontSize: "16px", fontWeight: "401" }}
+                className="mb-0 home-sec-2-box-h5 font-weight-401"
+                style={{ fontSize: "16px",}}
               >
                Top Collections
               </p>
@@ -134,25 +134,25 @@ const Nft_Collection = () => {
                         </div>
                         <div className="d-flex justify-content-between pt-2 w-100">
                             <div className="d-flex align-items-center gap-1">
-                                <p className="mb-0 home-sec-2-box-h5" style={{fontWeight:"401"}}>{item.type}</p>
+                                <p className="mb-0 home-sec-2-box-h5 font-weight-401">{item.type}</p>
                                 <div className="rounded-1 ajf14kafj d-flex align-items-center justify-content-center fkpajf"><p className="mb-0 fw-semibold">{item.num}</p></div>
                             </div>
-                            <p className="mb-0 home-sec-2-box-h5 d-flex align-items-center gap-1" style={{fontSize:"13px"}}>View All <GoArrowRight/></p>
+                            <p className="mb-0 home-sec-2-box-h5 d-flex align-items-center gap-1 fs-13">View All <GoArrowRight/></p>
                         </div>
                     </div>
                     })
                 }
             </div>
-            <div className="d-flex align-items-center justify-content-between gap-3 flex-column flex-lg-row pt-4">
-                <p className="mb-0" style={{fontSize:"13.5px", color:"#878a99"}}>Showing <span className="fw-semibold">1</span> to <span className="fw-semibold">8</span> of <span className="fw-semibold">12</span> entries</p>
+            <div className="d-flex align-items-center color-878a99 justify-content-between gap-3 flex-column flex-lg-row pt-4">
+                <p className="mb-0" style={{fontSize:"13.5px",}}>Showing <span className="fw-semibold">1</span> to <span className="fw-semibold">8</span> of <span className="fw-semibold">12</span> entries</p>
                 <div className="d-flex gap-2">
-                    <button className="rounded-1 py-1 px-2 takreeban-bg location-heading-parent" style={{color:"#8b919f", fontSize:"13px"}}>Previous</button>
-                    <button className="rounded-1 py-1 px-2 takreeban-bg location-heading-parent home-sec-2-box-h5" style={{fontSize:"13px"}}>1</button>
-                    <button className="rounded-1 py-1 px-2 takreeban-bg location-heading-parent home-sec-2-box-h5" style={{fontSize:"13px"}}>2</button>
-                    <button className="rounded-1 py-1 px-2 takreeban-bg location-heading-parent home-sec-2-box-h5" style={{fontSize:"13px"}}>3</button>
-                    <button className="rounded-1 py-1 px-2 takreeban-bg location-heading-parent home-sec-2-box-h5" style={{fontSize:"13px"}}>4</button>
-                    <button className="rounded-1 py-1 px-2 takreeban-bg location-heading-parent home-sec-2-box-h5" style={{fontSize:"13px"}}>5</button>
-                    <button className="rounded-1 py-1 px-2 takreeban-bg location-heading-parent" style={{color:"#8b919f", fontSize:"13px"}}>Next</button>
+                    <button className="rounded-1 py-1 px-2 takreeban-bg location-heading-parent fs-13" style={{color:"#8b919f", }}>Previous</button>
+                    <button className="rounded-1 py-1 px-2 takreeban-bg location-heading-parent home-sec-2-box-h5 fs-13">1</button>
+                    <button className="rounded-1 py-1 px-2 takreeban-bg location-heading-parent home-sec-2-box-h5 fs-13">2</button>
+                    <button className="rounded-1 py-1 px-2 takreeban-bg location-heading-parent home-sec-2-box-h5 fs-13" >3</button>
+                    <button className="rounded-1 py-1 px-2 takreeban-bg location-heading-parent home-sec-2-box-h5 fs-13">4</button>
+                    <button className="rounded-1 py-1 px-2 takreeban-bg location-heading-parent home-sec-2-box-h5 fs-13">5</button>
+                    <button className="rounded-1 py-1 px-2 takreeban-bg location-heading-parent fs-13" style={{color:"#8b919f"}}>Next</button>
                 </div>
             </div>
           </div>

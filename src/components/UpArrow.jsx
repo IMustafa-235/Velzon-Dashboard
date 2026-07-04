@@ -30,16 +30,12 @@ const UpArrow = () => {
   return (
     <>
       {showBtn && (
-        <div
-          className="arrowUp-btn-parent"
-          onClick={goTop}
-        >
+        <div className="arrowUp-btn-parent" onClick={goTop}>
           <button
-            className="d-flex align-items-center justify-content-center rounded-1"
+            className="d-flex align-items-center justify-content-center rounded-1 border-0"
             style={{
               backgroundColor: "#f06548",
               padding: "12px 13px",
-              border: "none",
               cursor: "pointer",
             }}
           >

@@ -4,23 +4,21 @@ import { LayoutChangeContext } from "../context/LayoutChange";
 import { Sidebar_Context } from "../context/Sidebar_Context";
 import { Offcanvas } from "bootstrap";
 
-const SettingsBtn = ({themeSwitch ,setThemeSwitch}) => {
+const SettingsBtn = ({ themeSwitch, setThemeSwitch }) => {
   const { layout, setLayout } = useContext(LayoutChangeContext);
-  const {sidebarBgChange, setSidebarBgChange} = useContext(Sidebar_Context)
+  const { sidebarBgChange, setSidebarBgChange } = useContext(Sidebar_Context);
   const openOffcanvas = () => {
     const offcanvasElement = document.getElementById("layoutChangerBar");
-  
+
     if (offcanvasElement) {
-      const bsOffcanvas =
-        Offcanvas.getOrCreateInstance(offcanvasElement);
-  
+      const bsOffcanvas = Offcanvas.getOrCreateInstance(offcanvasElement);
+
       bsOffcanvas.show();
     }
   };
   useEffect(() => {
     openOffcanvas();
   }, []);
-  
 
   return (
     <div className="d-lg-block d-none">
@@ -152,12 +150,11 @@ const SettingsBtn = ({themeSwitch ,setThemeSwitch}) => {
                 Horizontal
               </p>
             </div>
-
           </div>
           <p className="mb-0 mt-4 offcanvas-layout-text">COLOR SCHEME</p>
           <p className="mb-0 offcanvas-cl-text">Choose Light or Dark Scheme.</p>
           <div className="d-flex gap-4">
-          <div>
+            <div>
               <div
                 className="set-radio-btn mt-3"
                 onClick={() => setThemeSwitch(false)}
@@ -204,9 +201,10 @@ const SettingsBtn = ({themeSwitch ,setThemeSwitch}) => {
                 Light
               </p>
             </div>
-          <div>
+            <div>
               <div
-                className="set-radio-btn mt-3" style={{backgroundColor:"#212529"}}
+                className="set-radio-btn mt-3"
+                style={{ backgroundColor: "#212529" }}
                 onClick={() => setThemeSwitch(true)}
               >
                 <input
@@ -229,16 +227,40 @@ const SettingsBtn = ({themeSwitch ,setThemeSwitch}) => {
                   }}
                 >
                   <div className="vertical_layout">
-                    <div className="layoutLeftside" style={{backgroundColor:"#383b3f"}}>
-                      <div className="layout_Logo_Side" style={{backgroundColor:"#4c4f53"}}></div>
-                      <div className="layout_Logo_Side" style={{backgroundColor:"#4c4f53"}}></div>
-                      <div className="layout_Logo_Side" style={{backgroundColor:"#4c4f53"}}></div>
-                      <div className="layout_Logo_Side" style={{backgroundColor:"#4c4f53"}}></div>
+                    <div
+                      className="layoutLeftside"
+                      style={{ backgroundColor: "#383b3f" }}
+                    >
+                      <div
+                        className="layout_Logo_Side"
+                        style={{ backgroundColor: "#4c4f53" }}
+                      ></div>
+                      <div
+                        className="layout_Logo_Side"
+                        style={{ backgroundColor: "#4c4f53" }}
+                      ></div>
+                      <div
+                        className="layout_Logo_Side"
+                        style={{ backgroundColor: "#4c4f53" }}
+                      ></div>
+                      <div
+                        className="layout_Logo_Side"
+                        style={{ backgroundColor: "#4c4f53" }}
+                      ></div>
                     </div>
 
-                    <div className="layoutRightSide" style={{backgroundColor:"#212529"}}>
-                      <span className="lay_head_footer ms-1" style={{backgroundColor:"#383b3f"}}></span>
-                      <span className="lay_head_footer ms-1" style={{backgroundColor:"#383b3f"}}></span>
+                    <div
+                      className="layoutRightSide"
+                      style={{ backgroundColor: "#212529" }}
+                    >
+                      <span
+                        className="lay_head_footer ms-1"
+                        style={{ backgroundColor: "#383b3f" }}
+                      ></span>
+                      <span
+                        className="lay_head_footer ms-1"
+                        style={{ backgroundColor: "#383b3f" }}
+                      ></span>
                     </div>
                   </div>
                 </label>
@@ -255,7 +277,7 @@ const SettingsBtn = ({themeSwitch ,setThemeSwitch}) => {
           <p className="mb-0 mt-4 offcanvas-layout-text">SIDEBAR COLOR</p>
           <p className="mb-0 offcanvas-cl-text">Choose a color of Sidebar.</p>
           <div className="d-flex gap-4">
-          <div>
+            <div>
               <div
                 className="set-radio-btn mt-3"
                 onClick={() => setSidebarBgChange("sidebar-light")}
@@ -302,7 +324,7 @@ const SettingsBtn = ({themeSwitch ,setThemeSwitch}) => {
                 Light
               </p>
             </div>
-          <div>
+            <div>
               <div
                 className="set-radio-btn mt-3"
                 onClick={() => setSidebarBgChange("sidebar-dark")}
@@ -318,7 +340,7 @@ const SettingsBtn = ({themeSwitch ,setThemeSwitch}) => {
                   className="vertical_lable"
                   style={{
                     border:
-                    sidebarBgChange === "sidebar-dark"
+                      sidebarBgChange === "sidebar-dark"
                         ? "1px solid #0d3b66"
                         : "1px solid transparent",
                     borderRadius: "5px",
@@ -327,11 +349,26 @@ const SettingsBtn = ({themeSwitch ,setThemeSwitch}) => {
                   }}
                 >
                   <div className="vertical_layout">
-                    <div className="layoutLeftside rounded-1" style={{backgroundColor:"#405189"}}>
-                      <div className="layout_Logo_Side" style={{backgroundColor:"#536395"}}></div>
-                      <div className="layout_Logo_Side" style={{backgroundColor:"#536395"}}></div>
-                      <div className="layout_Logo_Side" style={{backgroundColor:"#536395"}}></div>
-                      <div className="layout_Logo_Side" style={{backgroundColor:"#536395"}}></div>
+                    <div
+                      className="layoutLeftside rounded-1"
+                      style={{ backgroundColor: "#405189" }}
+                    >
+                      <div
+                        className="layout_Logo_Side"
+                        style={{ backgroundColor: "#536395" }}
+                      ></div>
+                      <div
+                        className="layout_Logo_Side"
+                        style={{ backgroundColor: "#536395" }}
+                      ></div>
+                      <div
+                        className="layout_Logo_Side"
+                        style={{ backgroundColor: "#536395" }}
+                      ></div>
+                      <div
+                        className="layout_Logo_Side"
+                        style={{ backgroundColor: "#536395" }}
+                      ></div>
                     </div>
 
                     <div className="layoutRightSide">
@@ -365,7 +402,7 @@ const SettingsBtn = ({themeSwitch ,setThemeSwitch}) => {
                   className="vertical_lable"
                   style={{
                     border:
-                    sidebarBgChange === "sidebar-gradient"
+                      sidebarBgChange === "sidebar-gradient"
                         ? "1px solid #0d3b66"
                         : "1px solid transparent",
                     borderRadius: "5px",

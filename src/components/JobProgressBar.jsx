@@ -1,7 +1,7 @@
 import React from "react";
 import ReactApexChart from "react-apexcharts";
 
-const JobProgress = ({progress, progress_color}) => {
+const JobProgress = ({ progress, progress_color }) => {
   const options = {
     chart: {
       type: "radialBar",

@@ -1,5 +1,4 @@
 import * as React from 'react';
-import dayjs from 'dayjs';
 
 import { LocalizationProvider } from '@mui/x-date-pickers/LocalizationProvider';
 import { AdapterDayjs } from '@mui/x-date-pickers/AdapterDayjs';
@@ -25,7 +24,6 @@ function BasicDateCalendar({value, setValue}) {
     left: '0',
     overflow: 'hidden',
   
-    // Header
     '& .MuiPickersCalendarHeader-root': {
       backgroundColor: '#405189',
       color: '#fff',
@@ -48,7 +46,6 @@ function BasicDateCalendar({value, setValue}) {
       color: '#fff',
     },
   
-    // Week Days
     '& .MuiDayCalendar-header': {
       backgroundColor: '#405189',
       paddingBottom: '6px',
@@ -60,7 +57,6 @@ function BasicDateCalendar({value, setValue}) {
       height: '20px',
     },
   
-    // Days
     '& .MuiPickersDay-root': {
       color: 'black',
       fontSize: '14px',

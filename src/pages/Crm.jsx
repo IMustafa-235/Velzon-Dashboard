@@ -266,10 +266,9 @@ const Crm = () => {
               >
                 <div className="d-flex align-items-center justify-content-between">
                   <p
-                    className="mb-0"
+                    className="mb-0 color-878a99"
                     style={{
                       fontSize: "12px",
-                      color: "#878a99",
                       fontWeight: "450",
                     }}
                   >
@@ -279,7 +278,7 @@ const Crm = () => {
                   {item.downArrow}
                 </div>
                 <div className="d-flex align-items-center gap-3 py-3">
-                  <span style={{ color: "#878a99" }}>{item.icon}</span>
+                  <span className="color-878a99">{item.icon}</span>
 
                   <h4 className="mb-0 home-sec-2-box-h5">
                     {item.id === 1 && (
@@ -346,7 +345,7 @@ const Crm = () => {
 
                       <p className="mb-0 pfam" style={{ fontSize: "11.8px" }}>
                         <span className="fw-semibold">SORT BY: </span>
-                        <span style={{ color: "#878a99" }}>
+                        <span className="color-878a99">
                           Nov 2021 <MdKeyboardArrowDown />
                         </span>
                       </p>
@@ -369,7 +368,7 @@ const Crm = () => {
 
                       <p className="mb-0 pfam" style={{ fontSize: "11.8px" }}>
                         <span className="fw-semibold">SORT BY: </span>
-                        <span style={{ color: "#878a99" }}>
+                        <span className="color-878a99">
                           Monthly <MdKeyboardArrowDown />
                         </span>
                       </p>
@@ -389,7 +388,7 @@ const Crm = () => {
 
                   <p className="mb-0 pfam" style={{ fontSize: "11.8px" }}>
                     <span className="fw-semibold">SORT BY: </span>
-                    <span style={{ color: "#878a99" }}>
+                    <span className="color-878a99">
                       Current Year <MdKeyboardArrowDown />
                     </span>
                   </p>
@@ -510,8 +509,7 @@ const Crm = () => {
             </div>
             <div className="d-flex justify-content-between align-items-center py-3 px-3">
               <p
-                className="mb-0"
-                style={{ fontSize: "13px", color: "#878a99" }}
+                className="mb-0 fs-13 color-878a99"
               >
                 <span className="fw-semibold">4</span> of{" "}
                 <span className="fw-semibold">10</span> remaining
@@ -534,8 +532,8 @@ const Crm = () => {
                       <p className="mb-0 tasks-para">{item.text}</p>
                     </div>
                     <p
-                      className="mb-0"
-                      style={{ fontSize: "12.5px", color: "#878a99" }}
+                      className="mb-0 color-878a99"
+                      style={{ fontSize: "12.5px", }}
                     >
                       {item.date}
                     </p>
@@ -544,8 +542,8 @@ const Crm = () => {
               })}
             </div>
             <p
-              className="mb-0 px-3 text-decoration-underline pt-2"
-              style={{ color: "#878a99", fontSize: "13.5px" }}
+              className="color-878a99 mb-0 px-3 text-decoration-underline pt-2"
+              style={{  fontSize: "13.5px" }}
             >
               Show more...
             </p>
@@ -577,9 +575,8 @@ const Crm = () => {
                         {meeting.date}
                       </p>
                       <p
-                        className="mb-0"
+                        className="color-878a99 mb-0"
                         style={{
-                          color: "#878a99",
                           marginTop: "-2px",
                           fontSize: "13.5px",
                         }}
@@ -590,10 +587,9 @@ const Crm = () => {
 
                     <div className="d-flex flex-column justify-content-center">
                       <p
-                        className="mb-0"
+                        className="mb-0 color-878a99"
                         style={{
                           fontSize: "13.2px",
-                          color: "#878a99",
                           fontWeight: "450",
                         }}
                       >

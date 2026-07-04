@@ -44,7 +44,7 @@ const ApexChart = () => {
 
     grid: {
       padding: {
-        left: 10,   // ✅ added breathing space
+        left: 10,
         right: 10,
       },
     },
@@ -63,7 +63,7 @@ const ApexChart = () => {
 
     yaxis: {
       labels: {
-        offsetX: -12, // ✅ IMPORTANT: moves numbers away from chart
+        offsetX: -12,
         style: {
           colors: "#878ab3",
           fontFamily: "Poppins, sans-serif",

@@ -1,10 +1,29 @@
 import { useState, useCallback } from "react";
 
 const DAYS = ["Sun", "Mon", "Tue", "Wed", "Thu", "Fri", "Sat"];
-const HOURS = ["1h","2h","3h","4h","5h","6h","7h","8h","9h","10h","11h","12h","13h","14h","15h","16h","17h","18h"];
+const HOURS = [
+  "1h",
+  "2h",
+  "3h",
+  "4h",
+  "5h",
+  "6h",
+  "7h",
+  "8h",
+  "9h",
+  "10h",
+  "11h",
+  "12h",
+  "13h",
+  "14h",
+  "15h",
+  "16h",
+  "17h",
+  "18h",
+];
 const SORT_OPTIONS = ["Current Week", "Last Week", "Last Month"];
 
-const COLOR_LOW  = "#2DB88A";
+const COLOR_LOW = "#2DB88A";
 const COLOR_HIGH = "#4DA6E8";
 
 function randVal() {
@@ -89,23 +108,86 @@ export default function AudienceHeatmap() {
   }, []);
 
   return (
-    <div style={{ fontFamily: "sans-serif", padding: "1.25rem", height:'430px', maxWidth: "100%" }}>
-      <div style={{ display: "flex", gap: "24px", justifyContent: "center", marginBottom: "16px" }}>
-        <div style={{ display: "flex", alignItems: "center", gap: "7px", fontSize: "13px", color: "#7a8a95" }}>
-          <span style={{ width: "16px", height: "16px", borderRadius: "3px", background: COLOR_LOW, display: "inline-block" }} />
+    <div
+      style={{
+        fontFamily: "sans-serif",
+        padding: "1.25rem",
+        height: "430px",
+        maxWidth: "100%",
+      }}
+    >
+      <div
+        style={{
+          display: "flex",
+          gap: "24px",
+          justifyContent: "center",
+          marginBottom: "16px",
+        }}
+      >
+        <div
+          style={{
+            display: "flex",
+            alignItems: "center",
+            gap: "7px",
+            fontSize: "13px",
+            color: "#7a8a95",
+          }}
+        >
+          <span
+            style={{
+              width: "16px",
+              height: "16px",
+              borderRadius: "3px",
+              background: COLOR_LOW,
+              display: "inline-block",
+            }}
+          />
           0 – 50
         </div>
-        <div style={{ display: "flex", alignItems: "center", gap: "7px", fontSize: "13px", color: "#7a8a95" }}>
-          <span style={{ width: "16px", height: "16px", borderRadius: "3px", background: COLOR_HIGH, display: "inline-block" }} />
+        <div
+          style={{
+            display: "flex",
+            alignItems: "center",
+            gap: "7px",
+            fontSize: "13px",
+            color: "#7a8a95",
+          }}
+        >
+          <span
+            style={{
+              width: "16px",
+              height: "16px",
+              borderRadius: "3px",
+              background: COLOR_HIGH,
+              display: "inline-block",
+            }}
+          />
           51 – 100
         </div>
       </div>
 
       <div>
-        <div style={{ minWidth: "100%", height:"100%" }}>
+        <div style={{ minWidth: "100%", height: "100%" }}>
           {data.map(({ day, values }) => (
-            <div key={day} style={{ display: "flex", alignItems: "center", gap: "2px", marginBottom: "2px" }}>
-              <div style={{ width: "40px", flexShrink: 0, fontSize: "12px", color: "#888", textAlign: "right", paddingRight: "8px" }}>
+            <div
+              key={day}
+              style={{
+                display: "flex",
+                alignItems: "center",
+                gap: "2px",
+                marginBottom: "2px",
+              }}
+            >
+              <div
+                style={{
+                  width: "40px",
+                  flexShrink: 0,
+                  fontSize: "12px",
+                  color: "#888",
+                  textAlign: "right",
+                  paddingRight: "8px",
+                }}
+              >
                 {day}
               </div>
               {values.map((val, i) => (
@@ -114,10 +196,26 @@ export default function AudienceHeatmap() {
             </div>
           ))}
 
-          <div style={{ display: "flex", alignItems: "center", gap: "2px", marginTop: "5px" }}>
+          <div
+            style={{
+              display: "flex",
+              alignItems: "center",
+              gap: "2px",
+              marginTop: "5px",
+            }}
+          >
             <div style={{ width: "40px", flexShrink: 0 }} />
             {HOURS.map((h) => (
-              <div key={h} style={{ flex: 1, minWidth: 0, textAlign: "center", fontSize: "11px", color: "#999" }}>
+              <div
+                key={h}
+                style={{
+                  flex: 1,
+                  minWidth: 0,
+                  textAlign: "center",
+                  fontSize: "11px",
+                  color: "#999",
+                }}
+              >
                 {h}
               </div>
             ))}

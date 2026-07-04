@@ -243,22 +243,19 @@ const Nft_Item_Details = () => {
                 <h5 className="home-sec-2-box-h5">Patterns Arts & Culture</h5>
                 <div className="d-flex align-items-center flex-wrap gap-4">
                   <p
-                    className="mb-0"
-                    style={{ fontSize: "13px", fontWeight: "401" }}
+                    className="fs-13 mb-0 font-weight-401"
                   >
                     <span style={{ color: "#9d9fab" }}>Creators : </span>
                     <span style={{ color: "#4b5b90" }}>Nancy Martino</span>
                   </p>
                   <p
-                    className="mb-0"
-                    style={{ fontSize: "13px", fontWeight: "401" }}
+                    className="fs-13 mb-0 font-weight-401"
                   >
                     <span style={{ color: "#9d9fab" }}>Seller : </span>
                     <span className="home-sec-2-box-h5">Rickey Teran</span>
                   </p>
                   <p
-                    className="mb-0"
-                    style={{ fontSize: "13px", fontWeight: "401" }}
+                    className="fs-13 mb-0 font-weight-401"
                   >
                     <span style={{ color: "#9d9fab" }}>Published : </span>
                     <span className="home-sec-2-box-h5">29 April, 2022</span>
@@ -273,8 +270,8 @@ const Nft_Item_Details = () => {
                     <IoStarSharp color="#f7b84b" size={16} />
                   </div>
                   <p
-                    className="mb-0"
-                    style={{ fontSize: "13px", color: "#8a8d9b" }}
+                    className="fs-13 mb-0"
+                    style={{ color: "#8a8d9b" }}
                   >
                     ( 5.50k Customer Review )
                   </p>
@@ -287,8 +284,7 @@ const Nft_Item_Details = () => {
                         className="rounded-1 d-flex flex-column justify-content-center align-items-center skaf10"
                       >
                         <p
-                          className="mb-0"
-                          style={{ color: "#878a99", fontSize: "13px" }}
+                          className="mb-0 fs-13 color-878a99"
                         >
                           {item.thing}
                         </p>
@@ -315,14 +311,13 @@ const Nft_Item_Details = () => {
                 </div>
                 <div className="d-flex flex-column justify-content-center gap-1 pt-4">
                   <p
-                    className="mb-0 home-sec-2-box-h5"
-                    style={{ fontSize: "14px", fontWeight: "401" }}
+                    className="mb-0 home-sec-2-box-h5 font-weight-401"
+                    style={{ fontSize: "14px",}}
                   >
                     Description :
                   </p>
                   <p
-                    className="mb-0"
-                    style={{ fontSize: "13px", color: "#878a99" }}
+                    className="fs-13 mb-0 color-878a99"
                   >
                     Cultural patterns are the similar behaviors within similar
                     situations we witness due to shared beliefs, values, norms
@@ -335,14 +330,13 @@ const Nft_Item_Details = () => {
               </div>
               <div>
                 <p
-                  className="mb-0 home-sec-2-box-h5 pb-3"
-                  style={{ fontSize: "14px", fontWeight: "401" }}
+                  className="mb-0 home-sec-2-box-h5 font-weight-401 pb-3"
+                  style={{ fontSize: "14px",  }}
                 >
                   Product Description :
                 </p>
                 <div
-                  className="d-flex align-items-center flex-wrap gap-1"
-                  style={{ fontSize: "13px", fontWeight: "401" }}
+                  className="fs-13 d-flex align-items-center flex-wrap gap-1 font-weight-401"
                 >
                   <p
                     className={`mb-0 px-3 py-2 almfaf02kf ${
@@ -410,8 +404,7 @@ const Nft_Item_Details = () => {
                             </td>
 
                             <td
-                              className="py-1 px-3 text-nowrap home-sec-2-box-h5"
-                              style={{ fontSize: "13px" }}
+                              className="py-1 px-3 text-nowrap home-sec-2-box-h5 fs-13"
                             >
                               {item.eth}
                             </td>
@@ -431,11 +424,7 @@ const Nft_Item_Details = () => {
                                   >
                                     {item.user_name}
                                   </div>
-                                  <small
-                                    style={{
-                                      fontSize: "13px",
-                                      color: "#878a99   ",
-                                    }}
+                                  <small className="fs-13 color-878a99"
                                   >
                                     {item.type}
                                   </small>
@@ -444,8 +433,7 @@ const Nft_Item_Details = () => {
                             </td>
 
                             <td
-                              className="py-3 px-3 text-nowrap home-sec-2-box-h5"
-                              style={{ fontSize: "13px" }}
+                              className="py-3 px-3 text-nowrap home-sec-2-box-h5 fs-13"
                             >
                               {item.time}
                             </td>
@@ -480,12 +468,12 @@ const Nft_Item_Details = () => {
                 <div className={`${detailsBox ? "d-block" : "d-none"}`}>
                   <div className="pt-4 pb-3 px-4 akfjaf91o">
                     <p
-                      className="mb-3 home-sec-2-box-h5"
-                      style={{ fontSize: "16.5px", fontWeight: "401" }}
+                      className="mb-3 home-sec-2-box-h5 font-weight-401"
+                      style={{ fontSize: "16.5px", }}
                     >
                       Patterns arts & culture
                     </p>
-                    <p className="mb-2" style={{ fontSize: "13px" }}>
+                    <p className="mb-2 fs-13">
                       Cultural patterns are the similar behaviors within similar
                       situations we witness due to shared beliefs, values, norms
                       and social practices that are steady over time. In art, a
@@ -495,8 +483,7 @@ const Nft_Item_Details = () => {
                       etc.
                     </p>
                     <ul
-                      className="d-flex flex-column justify-content-center p-0 ms-3 gap-2 afnaijf"
-                      style={{ fontSize: "13px" }}
+                      className="d-flex flex-column justify-content-center p-0 ms-3 gap-2 afnaijf fs-13"
                     >
                       <li className="">On digital or printed media</li>
                       <li>For commercial and personal projects</li>
@@ -512,8 +499,8 @@ const Nft_Item_Details = () => {
               >
                 <div className="d-flex flex-column justify-content-center ajfoi32ikf">
                   <p
-                    className="mb-0 home-sec-2-box-h5 pb-3"
-                    style={{ fontSize: "14px", fontWeight: "401" }}
+                    className="mb-0 home-sec-2-box-h5 font-weight-401 pb-3"
+                    style={{ fontSize: "14px",  }}
                   >
                     Ratings & Reviews
                   </p>
@@ -526,15 +513,14 @@ const Nft_Item_Details = () => {
                       <IoStarHalf size={18} color="#f7b84b" />
                     </div>
                     <p
-                      className="mb-0 home-sec-2-box-h5"
-                      style={{ fontSize: "14px", fontWeight: "401" }}
+                      className="mb-0 home-sec-2-box-h5 font-weight-401"
+                      style={{ fontSize: "14px", }}
                     >
                       4.8 out of 5
                     </p>
                   </div>
                   <p
-                    className="mb-0 text-center mt-2 mb-4"
-                    style={{ fontSize: "13px", color: "#878a99" }}
+                    className="mb-0 text-center mt-2 mb-4 fs-13 color-878a99"
                   >
                     Total <span className="fw-semibold">7.32k </span>reviews
                   </p>
@@ -549,8 +535,7 @@ const Nft_Item_Details = () => {
                           className="d-flex justify-content-between align-items-center"
                         >
                           <p
-                            className="mb-0 home-sec-2-box-h5"
-                            style={{ fontSize: "13px", fontWeight: "401" }}
+                            className="fs-13 mb-0 home-sec-2-box-h5 font-weight-401"
                           >
                             {item.stars} star
                           </p>
@@ -569,12 +554,7 @@ const Nft_Item_Details = () => {
                             ></div>
                           </div>
                           <p
-                            className="mb-0"
-                            style={{
-                              fontSize: "13px",
-                              color: "#878a99",
-                              fontWeight: "401",
-                            }}
+                            className="mb-0 fs-13 font-weight-401 color-878a99"
                           >
                             {item.value}
                           </p>
@@ -585,8 +565,8 @@ const Nft_Item_Details = () => {
                 </div>
                 <div className="afq014ka">
                   <p
-                    className="mb-3 home-sec-2-box-h5"
-                    style={{ fontSize: "14px", fontWeight: "401" }}
+                    className="mb-3 home-sec-2-box-h5 font-weight-401"
+                    style={{ fontSize: "14px",}}
                   >
                     Reviews:
                   </p>
@@ -603,8 +583,7 @@ const Nft_Item_Details = () => {
                           <IoStarSharp size={14} color="#f7b84b" />
                         </div>
                         <p
-                          className="mb-0 home-sec-2-box-h5"
-                          style={{ fontSize: "13px", fontWeight: "401" }}
+                          className="fs-13 mb-0 home-sec-2-box-h5 font-weight-401"
                         >
                           Superb Artwork
                         </p>
@@ -632,14 +611,14 @@ const Nft_Item_Details = () => {
                       </div>
                       <div className="d-flex justify-content-between align-items-center">
                         <p
-                          className="mb-0 home-sec-2-box-h5"
-                          style={{ fontSize: "14px", fontWeight: "401" }}
+                          className="mb-0 home-sec-2-box-h5 font-weight-401"
+                          style={{ fontSize: "14px", }}
                         >
                           Henry
                         </p>
                         <p
-                          className="mb-0"
-                          style={{ fontSize: "13px", color:"#9194a1"}}
+                          className="fs-13 mb-0"
+                          style={{ color:"#9194a1"}}
                         >
                           12 Jul, 21
                         </p>
@@ -652,18 +631,18 @@ const Nft_Item_Details = () => {
                         return <div key={item.id} className="d-flex flex-column justify-content-center p-3 rounded-1 location-heading-parent gap-3">
                         <div className="d-flex gap-4 align-items-center">
                           <div className="amkf19u1r"><p className="mb-0 d-flex align-items-center gap-1 fw-semibold" style={{color:"white"}}><IoStarSharp style={{marginTop:"-2px"}} size={10} />{item.rating}</p></div>
-                          <p className="mb-0" style={{color:"#898c9b", fontSize:"13px",}}>{item.massege}</p>
+                          <p className="mb-0 fs-13" style={{color:"#898c9b", }}>{item.massege}</p>
                         </div>
                         <div className="d-flex justify-content-between align-items-center">
                         <p
-                          className="mb-0 home-sec-2-box-h5"
-                          style={{ fontSize: "14px", fontWeight: "401" }}
+                          className="mb-0 home-sec-2-box-h5 font-weight-401"
+                          style={{ fontSize: "14px", }}
                         >
                           {item.name}
                         </p>
                         <p
-                          className="mb-0"
-                          style={{ fontSize: "13px", color:"#9194a1"}}
+                          className="fs-13 mb-0"
+                          style={{ color:"#9194a1"}}
                         >
                           {item.date}
                         </p>

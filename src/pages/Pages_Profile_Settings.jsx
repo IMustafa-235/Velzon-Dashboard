@@ -172,8 +172,8 @@ const Pages_Profile_Settings = () => {
 
             <label
               htmlFor="fileUpload"
-              className="takreeban-bg rounded-1 py-2 px-3 d-flex justify-content-center align-items-center gap-2 border-0 color-8d8e90"
-              style={{ fontSize: "13px", cursor: "pointer" }}
+              className="fs-13 takreeban-bg rounded-1 py-2 px-3 d-flex justify-content-center align-items-center gap-2 border-0 color-8d8e90"
+              style={{  cursor: "pointer" }}
             >
               <RiImageEditLine /> Change Cover
             </label>
@@ -222,8 +222,7 @@ const Pages_Profile_Settings = () => {
                   </div>
                   <h6 className="home-sec-2-box-h5 mb-1 mt-4">Anna Adme</h6>
                   <p
-                    className="mb-0"
-                    style={{ color: "#878a99", fontSize: "13px" }}
+                    className="mb-0 fs-13 color-878a99"
                   >
                     Lead Designer / Developer
                   </p>
@@ -382,8 +381,7 @@ const Pages_Profile_Settings = () => {
                     <div className="d-flex flex-wrap gap-3">
                       <div className="d-flex flex-column gap-2 justify-content-center pahaajf">
                         <p
-                          className="mb-0"
-                          style={{ fontSize: "13px", fontWeight: "401" }}
+                          className="fs-13 mb-0 font-weight-401"
                         >
                           First Name
                         </p>
@@ -395,8 +393,7 @@ const Pages_Profile_Settings = () => {
                       </div>
                       <div className="d-flex flex-column gap-2 justify-content-center pahaajf ms-lg-1">
                         <p
-                          className="mb-0"
-                          style={{ fontSize: "13px", fontWeight: "401" }}
+                          className="fs-13 mb-0 font-weight-401"
                         >
                           Last Name
                         </p>
@@ -408,8 +405,7 @@ const Pages_Profile_Settings = () => {
                       </div>
                       <div className="d-flex flex-column gap-2 justify-content-center pahaajf">
                         <p
-                          className="mb-0"
-                          style={{ fontSize: "13px", fontWeight: "401" }}
+                          className="fs-13 mb-0 font-weight-401" 
                         >
                           Adame
                         </p>
@@ -421,8 +417,7 @@ const Pages_Profile_Settings = () => {
                       </div>
                       <div className="d-flex flex-column gap-2 justify-content-center pahaajf ms-lg-1">
                         <p
-                          className="mb-0"
-                          style={{ fontSize: "13px", fontWeight: "401" }}
+                          className="fs-13 mb-0 font-weight-401"
                         >
                           Email Address
                         </p>
@@ -435,8 +430,7 @@ const Pages_Profile_Settings = () => {
                     </div>
                     <div className="d-flex flex-column gap-2 justify-content-center w-100">
                       <p
-                        className="mb-0"
-                        style={{ fontSize: "13px", fontWeight: "401" }}
+                        className="fs-13 mb-0 font-weight-401"
                       >
                         Joining Date
                       </p>
@@ -449,8 +443,7 @@ const Pages_Profile_Settings = () => {
 
                     <div className="d-flex flex-column gap-2 justify-content-center w-100">
                       <p
-                        className="mb-0"
-                        style={{ fontSize: "13px", fontWeight: 401 }}
+                        className="fs-13 mb-0 font-weight-401"
                       >
                         Skills
                       </p>
@@ -533,8 +526,7 @@ const Pages_Profile_Settings = () => {
                     <div className="d-flex flex-wrap gap-3">
                       <div className="d-flex flex-column gap-2 justify-content-center pahaajf">
                         <p
-                          className="mb-0"
-                          style={{ fontSize: "13px", fontWeight: "401" }}
+                          className="fs-13 mb-0 font-weight-401" 
                         >
                           Designation
                         </p>
@@ -546,8 +538,7 @@ const Pages_Profile_Settings = () => {
                       </div>
                       <div className="d-flex flex-column gap-2 justify-content-center pahaajf ms-lg-1">
                         <p
-                          className="mb-0"
-                          style={{ fontSize: "13px", fontWeight: "401" }}
+                          className="fs-13 mb-0 font-weight-401"
                         >
                           Website
                         </p>
@@ -561,8 +552,7 @@ const Pages_Profile_Settings = () => {
                     <div className="d-flex flex-wrap gap-3">
                       <div className="d-flex flex-column gap-2 justify-content-center shgy9s">
                         <p
-                          className="mb-0"
-                          style={{ fontSize: "13px", fontWeight: "401" }}
+                          className="fs-13 mb-0 font-weight-401"
                         >
                           City
                         </p>
@@ -574,8 +564,7 @@ const Pages_Profile_Settings = () => {
                       </div>
                       <div className="d-flex flex-column gap-2 justify-content-center shgy9s ms-lg-1">
                         <p
-                          className="mb-0"
-                          style={{ fontSize: "13px", fontWeight: "401" }}
+                          className="fs-13 mb-0 font-weight-401"
                         >
                           Country
                         </p>
@@ -587,8 +576,7 @@ const Pages_Profile_Settings = () => {
                       </div>
                       <div className="d-flex flex-column gap-2 justify-content-center shgy9s ms-lg-1">
                         <p
-                          className="mb-0"
-                          style={{ fontSize: "13px", fontWeight: "401" }}
+                          className="fs-13 mb-0 font-weight-401"
                         >
                           Zip Code
                         </p>
@@ -601,8 +589,7 @@ const Pages_Profile_Settings = () => {
                     </div>
                     <div className="d-flex flex-column gap-2 justify-content-center w-100">
                       <p
-                        className="mb-0"
-                        style={{ fontSize: "13px", fontWeight: "401" }}
+                        className="fs-13 mb-0 font-weight-401"
                       >
                         Description
                       </p>
@@ -619,8 +606,7 @@ const Pages_Profile_Settings = () => {
                     <div className="d-flex flex-wrap gap-3">
                       <div className="d-flex flex-column gap-2 justify-content-center shgy9s">
                         <p
-                          className="mb-0"
-                          style={{ fontSize: "13px", fontWeight: "401" }}
+                          className="fs-13 mb-0 font-weight-401"
                         >
                           Old Password*
                         </p>
@@ -632,8 +618,7 @@ const Pages_Profile_Settings = () => {
                       </div>
                       <div className="d-flex flex-column gap-2 justify-content-center shgy9s ms-lg-1">
                         <p
-                          className="mb-0"
-                          style={{ fontSize: "13px", fontWeight: "401" }}
+                          className="fs-13 mb-0 font-weight-401"
                         >
                           New Password*
                         </p>
@@ -645,8 +630,7 @@ const Pages_Profile_Settings = () => {
                       </div>
                       <div className="d-flex flex-column gap-2 justify-content-center shgy9s ms-lg-1">
                         <p
-                          className="mb-0"
-                          style={{ fontSize: "13px", fontWeight: "401" }}
+                          className="fs-13 mb-0 font-weight-401"
                         >
                           Confirm Password*
                         </p>
@@ -658,8 +642,8 @@ const Pages_Profile_Settings = () => {
                       </div>
                     </div>
                     <p
-                      className="mb-3 text-decoration-underline mt-2"
-                      style={{ color: "#405189", fontSize: "13px" }}
+                      className="mb-3 text-decoration-underline fs-13 mt-2"
+                      style={{ color: "#405189", }}
                     >
                       Forgot Password ?
                     </p>
@@ -674,8 +658,8 @@ const Pages_Profile_Settings = () => {
                           Login History
                         </h6>
                         <p
-                          className="mb-0"
-                          style={{ fontSize: "13px", color: "#33416e" }}
+                          className="fs-13 mb-0"
+                          style={{ color: "#33416e" }}
                         >
                           All Logout
                         </p>
@@ -699,28 +683,20 @@ const Pages_Profile_Settings = () => {
                                 </div>
                                 <div className="d-flex flex-column gap-1 justify-content-center">
                                   <p
-                                    className="mb-0 home-sec-2-box-h5"
-                                    style={{
-                                      fontSize: "13px",
-                                      fontWeight: "401",
-                                    }}
+                                    className="mb-0 home-sec-2-box-h5 fs-13 font-weight-401"
                                   >
                                     {item.phone}
                                   </p>
                                   <p
-                                    className="mb-0 text-nowrap"
-                                    style={{
-                                      fontSize: "13px",
-                                      color: "#878a99",
-                                    }}
+                                    className="mb-0 text-nowrap fs-13 color-878a99"
                                   >
                                     {item.address}
                                   </p>
                                 </div>
                               </div>
                               <p
-                                className="mb-0"
-                                style={{ color: "#405189", fontSize: "13px" }}
+                                className="mb-0 fs-13"
+                                style={{ color: "#405189", }}
                               >
                                 Logout
                               </p>
@@ -735,8 +711,7 @@ const Pages_Profile_Settings = () => {
                   <div className="d-flex flex-column gap-3 justify-content-center pt-4 px-4">
                     <div className="d-flex flex-column gap-2 justify-content-center w-100">
                       <p
-                        className="mb-0"
-                        style={{ fontSize: "13px", fontWeight: "401" }}
+                        className="fs-13 mb-0 font-weight-401"
                       >
                         Job Title
                       </p>
@@ -749,8 +724,7 @@ const Pages_Profile_Settings = () => {
                     <div className="d-flex align-items-center justify-content-center gap-4 flex-column flex-lg-row">
                       <div className="d-flex flex-column gap-2 justify-content-center auitjvamv w-100-percent">
                         <p
-                          className="mb-0"
-                          style={{ fontSize: "13px", fontWeight: "401" }}
+                          className="fs-13 mb-0 font-weight-401"
                         >
                           Job Title
                         </p>
@@ -763,27 +737,25 @@ const Pages_Profile_Settings = () => {
 
                       <div className="d-flex flex-column gap-2 justify-content-center w-100-percent vnvafiov">
                         <p
-                          className="mb-0"
-                          style={{ fontSize: "13px", fontWeight: "401" }}
+                          className="fs-13 mb-0 font-weight-401"
                         >
                           Experience Years
                         </p>
                         <button className="yrugnvafj w-100 rounded-1 py-2 px-3 takreeban-bg black-d6d6d6 d-flex align-items-center justify-content-between">
-                          <p className="mb-0" style={{ fontSize: "13px" }}>
+                          <p className="mb-0 fs-13">
                             2017
                           </p>
                           <MdKeyboardArrowDown size={16} />
                         </button>
                       </div>
                       <p
-                        className="mb-0 pt-lg-4 home-sec-2-box-h5"
-                        style={{ fontSize: "13px" }}
+                        className="mb-0 pt-lg-4 home-sec-2-box-h5 fs-13"
                       >
                         to
                       </p>
                       <div className="d-flex flex-column gap-2 justify-content-center mt-lg-4 w-100-percent vnvafiov">
                         <button className="yrugnvafj rounded-1 py-2 px-3 takreeban-bg black-d6d6d6 d-flex align-items-center justify-content-between w-100">
-                          <p className="mb-0" style={{ fontSize: "13px" }}>
+                          <p className="mb-0 fs-13">
                             2020
                           </p>
                           <MdKeyboardArrowDown size={16} />
@@ -792,8 +764,7 @@ const Pages_Profile_Settings = () => {
                     </div>
                     <div className="d-flex flex-column justify-content-center gap-2">
                       <p
-                        className="mb-0"
-                        style={{ fontSize: "13px", fontWeight: "401" }}
+                        className="fs-13 mb-0 font-weight-401"
                       >
                         Job Description
                       </p>
@@ -831,14 +802,13 @@ const Pages_Profile_Settings = () => {
                         <div className="d-flex align-items-start flex-md-row flex-column gap-4">
                           <div className="d-flex flex-column justify-content-center gap-1">
                             <p
-                              className="mb-0 home-sec-2-box-h5"
-                              style={{ fontSize: "14px", fontWeight: "401" }}
+                              className="mb-0 home-sec-2-box-h5 font-weight-401"
+                              style={{ fontSize: "14px", }}
                             >
                               Two-factor Authentication
                             </p>
                             <p
-                              className="mb-0"
-                              style={{ fontSize: "13px", color: "#878a99" }}
+                              className="fs-13 mb-0 color-878a99"
                             >
                               Two-factor authentication is an enhanced security
                               meansur. Once enabled, you'll be required to give
@@ -867,8 +837,7 @@ const Pages_Profile_Settings = () => {
                               Secondary Verification
                             </p>
                             <p
-                              className="mb-0"
-                              style={{ fontSize: "13px", color: "#878a99" }}
+                              className="fs-13 mb-0 color-878a99"
                             >
                               The first factor is a password and the second
                               commonly includes a text with a code sent to your
@@ -897,8 +866,7 @@ const Pages_Profile_Settings = () => {
                               Set up secondary method
                             </p>
                             <p
-                              className="mb-0"
-                              style={{ fontSize: "13px", color: "#878a99" }}
+                              className="fs-13 mb-0 color-878a99"
                             >
                               A backup code is automatically generated for you
                               when you turn on two-factor authentication through
@@ -932,20 +900,12 @@ const Pages_Profile_Settings = () => {
                               >
                                 <div className="d-flx flex-column justify-content-center gap-2">
                                   <p
-                                    className="mb-0"
-                                    style={{
-                                      fontSize: "13px",
-                                      fontWeight: "402",
-                                    }}
+                                    className="mb-0 fs-13 font-weight-401"
                                   >
                                     {item.title}
                                   </p>
                                   <p
-                                    className="mb-0"
-                                    style={{
-                                      color: "#878a99",
-                                      fontSize: "13px",
-                                    }}
+                                    className="mb-0 fs-13 color-878a99"
                                   >
                                     {item.subtitle}
                                   </p>

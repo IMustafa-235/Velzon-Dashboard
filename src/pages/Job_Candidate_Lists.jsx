@@ -161,14 +161,12 @@ const filter_candidates = data.filter((candidate) => {
                       />
                       <div className="d-flex flex-column justify-content-center gap-2">
                         <p
-                          className="mb-0 home-sec-2-box-h5"
-                          style={{ fontWeight: "401" }}
+                          className="mb-0 home-sec-2-box-h5 font-weight-401"
                         >
                           {item.name}
                         </p>
                         <p
-                          className="mb-0"
-                          style={{ fontSize: "13px", color: "#878a99" }}
+                          className="fs-13 mb-0 color-878a99"
                         >
                           {item.type}
                         </p>
@@ -176,11 +174,10 @@ const filter_candidates = data.filter((candidate) => {
                     </div>
                     <div className="d-flex align-items-center gap-4">
                       <div
-                        className="d-flex align-items-center gap-2"
-                        style={{ fontSize: "13px" }}
+                        className="d-flex align-items-center gap-2 fs-13"
                       >
                         <GoLocation color="#405189" />
-                        <p className="mb-0 text-nowrap" style={{ color: "#878a99" }}>
+                        <p className="mb-0 text-nowrap color-878a99">
                           {item.location}
                         </p>
                       </div>
@@ -220,8 +217,7 @@ const filter_candidates = data.filter((candidate) => {
                         <IoIosStar /> {item.stars}
                       </div>
                       <p
-                        className="mb-0 text-nowrap"
-                        style={{ fontSize: "13px", color: "#878a99" }}
+                        className="fs-13 mb-0 text-nowrap color-878a99"
                       >
                         {item.rating}
                       </p>
@@ -248,11 +244,11 @@ const filter_candidates = data.filter((candidate) => {
             })}
             <div className="d-flex justify-content-end">
                 <div className="d-flex gap-2">
-                    <button className="rounded-1 py-1 px-2 takreeban-bg location-heading-parent" style={{color:"#8b919f", fontSize:"13px"}}>Previous</button>
-                    <button className="rounded-1 py-1 px-2 takreeban-bg location-heading-parent home-sec-2-box-h5" style={{fontSize:"13px"}}>1</button>
-                    <button className="rounded-1 py-1 px-2 takreeban-bg location-heading-parent home-sec-2-box-h5" style={{fontSize:"13px"}}>2</button>
-                    <button className="rounded-1 py-1 px-2 takreeban-bg location-heading-parent home-sec-2-box-h5" style={{fontSize:"13px"}}>3</button>
-                    <button className="rounded-1 py-1 px-2 takreeban-bg location-heading-parent" style={{color:"#8b919f", fontSize:"13px"}}>Next</button>
+                    <button className="rounded-1 py-1 px-2 takreeban-bg location-heading-parent fs-13" style={{color:"#8b919f", }}>Previous</button>
+                    <button className="rounded-1 py-1 px-2 takreeban-bg location-heading-parent home-sec-2-box-h5 fs-13">1</button>
+                    <button className="rounded-1 py-1 px-2 takreeban-bg location-heading-parent home-sec-2-box-h5 fs-13">2</button>
+                    <button className="rounded-1 py-1 px-2 takreeban-bg location-heading-parent home-sec-2-box-h5 fs-13">3</button>
+                    <button className="rounded-1 py-1 px-2 takreeban-bg location-heading-parent fs-13" style={{color:"#8b919f", }}>Next</button>
                 </div>
             </div>
           </div>

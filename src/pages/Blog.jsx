@@ -235,7 +235,7 @@ const Blog = () => {
                             </div>
                             <div className='d-flex flex-column gap-2'>
                                 <p className='mb-0 home-sec-2-box-h5'>{item.num}</p>
-                                <p className='mb-0' style={{fontSize:"13px", color:"#878a99"}}>{item.text}</p>
+                                <p className='mb-0 fs-13 color-878a99'>{item.text}</p>
                             </div>
                         </div>
                         })
@@ -245,7 +245,7 @@ const Blog = () => {
                   <div className='fafjaf0a takreeban-bg py-2 shadow-sm rounded-1'>
                   <div className="d-flex align-items-center justify-content-between border-e9ebec px-3 pb-3 py-2">
               <h6 className="mb-0 source-chart-h6">Site Visitors</h6>
-              <div style={{ fontSize: "13.2px", color: "#878a99" }}>
+              <div style={{ fontSize: "13.2px", }} className='color-878a99'>
                 <span className="fw-semibold">SORT BY: </span>
                 Current Week <MdKeyboardArrowDown />
               </div>
@@ -299,9 +299,9 @@ const Blog = () => {
                     <img src={item.img} width={48} className='rounded-1' alt="" />
                   </div>
                   <div className='d-flex flex-column justify-content-center'>
-                    <p className='mb-0' style={{fontSize:"13px", color:"#495057", fontWeight:"500"}}><span className='home-sec-2-box-h5'>{item.name}</span><span style={{color:"#9099a8"}}> Has</span></p>
+                    <p className='mb-0 fs-13' style={{color:"#495057", fontWeight:"500"}}><span className='home-sec-2-box-h5'>{item.name}</span><span style={{color:"#9099a8"}}> Has</span></p>
                     <span style={{fontSize:"13px", color:"#9099a8", fontWeight:"500"}}>commented</span>
-                    <p className='mb-0' style={{color:"#878a99", fontSize:"13px", marginTop:"5px"}}>
+                    <p className='mb-0 fs-13 color-878a99' style={{ marginTop:"5px"}}>
                     " {item.comment} "
                     </p>
                   </div>
@@ -315,7 +315,7 @@ const Blog = () => {
         <div className="takreeban-bg py-2 shadow-sm rounded-1 nfafajoa">
             <div className="d-flex align-items-center justify-content-between border-e9ebec px-3 pb-3 py-2">
               <h6 className="mb-0 source-chart-h6">Recent Article</h6>
-              <div style={{ fontSize: "13.2px", color: "#878a99" }}>
+              <div style={{ fontSize: "13.2px", }} className='color-878a99'>
                 <span className="fw-semibold">SORT BY: </span>
                 Popular <MdKeyboardArrowDown />
               </div>
@@ -339,25 +339,25 @@ const Blog = () => {
                   {recent_article_data.map((item) => {
                     return (
                       <tr key={item.id}>
-                        <td><span style={{fontSize:"13px"}}>{item.no}</span></td>
-                        <td className='d-flex align-items-center gap-2 text-nowrap' style={{fontSize:"13px"}}>
+                        <td><span className='fs-13'>{item.no}</span></td>
+                        <td className='d-flex align-items-center gap-2 text-nowrap fs-13' >
                           <img src={item.img} width={60} className='rounded-1' alt="" />
                           <p className='mb-0'>{item.tittle}</p>
                         </td>
-                        <td className='text-nowrap' style={{fontSize: "13px"}}>
+                        <td className='text-nowrap fs-13'>
                           {item.post_date}
                         </td>
                         <td><button className='ra-categay rounded-1 fw-semibold'>{item.category}</button></td>
-                        <td className='text-nowrap' style={{fontSize: "13px"}}>
+                        <td className='text-nowrap fs-13'>
                           {item.comment}
                         </td>
-                        <td className='text-nowrap' style={{fontSize: "13px"}}>
+                        <td className='text-nowrap fs-13'>
                           {item.like}
                         </td>
-                        <td className='text-nowrap' style={{fontSize: "13px"}}>
+                        <td className='text-nowrap fs-13'>
                           {item.shared}
                         </td>
-                        <td className='text-nowrap' style={{fontSize: "13px"}}>
+                        <td className='text-nowrap fs-13'>
                           {item.viewers}
                         </td>
                       </tr>
@@ -402,7 +402,7 @@ const Blog = () => {
                   <div className='d-flex w-100 justify-justify-content-between'>
                     <div className='w-100'>
                       <h6 className='home-sec-2-box-h5 mb-0 nafacmofm'>Anna Adame</h6>
-                      <p className='mb-0 mt-1' style={{fontSize:"13px", color:"#878a99"}}>Founder</p>
+                      <p className='mb-0 mt-1 fs-13 color-878a99'>Founder</p>
                   </div>
                   <button className='project-ls-btn d-flex align-items-center rounded-1 mt-1'>
                     <IoIosSettings/> Setting
@@ -412,7 +412,7 @@ const Blog = () => {
                     {
                       project_last_data.map((item)=>{
                         return <div key={item.id} className='p-2 rounded-1 fanhfOJA'>
-                        <p className='mb-0 text-truncate' style={{fontSize:"13px", color:"#878a99"}}>{item.text}</p>
+                        <p className='mb-0 text-truncate fs-13 color-878a99'>{item.text}</p>
                         <p className='mb-0 text-truncate'>{item.value}</p>
                       </div>})
                     }

@@ -31,30 +31,40 @@ const ApexChart = () => {
       borderColor: "#eef1f5",
     },
     xaxis: {
-        categories: ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep"],
-        labels: {
-          style: {
-            colors: "#878a99",
-            fontFamily: "Poppins, sans-serif",
-            fontSize: "11px", // pehle 13px tha
-            fontWeight: 400,
-          },
+      categories: [
+        "Jan",
+        "Feb",
+        "Mar",
+        "Apr",
+        "May",
+        "Jun",
+        "Jul",
+        "Aug",
+        "Sep",
+      ],
+      labels: {
+        style: {
+          colors: "#878a99",
+          fontFamily: "Poppins, sans-serif",
+          fontSize: "11px",
+          fontWeight: 400,
         },
       },
+    },
 
     yaxis: {
-        min: 0,
-        max: 150,
-        tickAmount: 3,
-        labels: {
-          style: {
-            colors: "#878a99",
-            fontFamily: "Poppins, sans-serif",
-            fontSize: "11px", // pehle 13px tha
-            fontWeight: 400,
-          },
+      min: 0,
+      max: 150,
+      tickAmount: 3,
+      labels: {
+        style: {
+          colors: "#878a99",
+          fontFamily: "Poppins, sans-serif",
+          fontSize: "11px",
+          fontWeight: 400,
         },
       },
+    },
 
     legend: {
       position: "bottom",
@@ -75,11 +85,7 @@ const ApexChart = () => {
       theme: "light",
     },
 
-    colors: [
-      "#59679C", // Artwork
-      "#2EC4B6", // Auction
-      "#E8EBF0", // Creators
-    ],
+    colors: ["#59679C", "#2EC4B6", "#E8EBF0"],
   };
 
   const series = [

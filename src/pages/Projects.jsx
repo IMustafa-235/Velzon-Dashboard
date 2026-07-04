@@ -330,8 +330,8 @@ const Projects = () => {
                     </div>
                     <div className="d-flex flex-column justify-content-center gap-3">
                       <p
-                        className="mb-0 text-nowrap"
-                        style={{ color: "#878a99", fontSize: "13.3px" }}
+                        className="color-878a99 mb-0 text-nowrap"
+                        style={{  fontSize: "13.3px" }}
                       >
                         {item.text_1}
                       </p>
@@ -363,8 +363,8 @@ const Projects = () => {
                         )}
                       </h6>
                       <p
-                        className="mb-0 text-nowrap"
-                        style={{ color: "#878a99", fontSize: "12.5px" }}
+                        className="mb-0 text-nowrap color-878a99"
+                        style={{ fontSize: "12.5px" }}
                       >
                         {item.text_2}
                       </p>
@@ -459,8 +459,7 @@ const Projects = () => {
                     </p>
                   </div>
                   <p
-                    className="mb-0 chart-pfka text-center"
-                    style={{ fontSize: "13px" }}
+                    className="mb-0 chart-pfka text-center fs-13"
                   >
                     {item.name}
                   </p>
@@ -528,8 +527,8 @@ const Projects = () => {
                         <td style={{ fontSize: "13.5px" }}>
                           <div className="d-flex align-items-center gap-1">
                             <p
-                              className="mb-0"
-                              style={{ color: "#8f939f", fontSize: "13px" }}
+                              className="mb-0 fs-13"
+                              style={{ color: "#8f939f",}}
                             >
                               {item.progress}
                             </p>
@@ -582,8 +581,8 @@ const Projects = () => {
                         </td>
 
                         <td
-                          style={{ fontSize: "13.5px", color: "#878a99" }}
-                          className="text-nowrap"
+                          style={{ fontSize: "13.5px", }}
+                          className="text-nowrap color-878a99"
                         >
                           {item.due_date}
                         </td>
@@ -622,7 +621,7 @@ const Projects = () => {
           <div className="projects-my-task-table py-3 products_scrollbar takreeban-bg shadow-sm rounded-1">
             <div className="d-flex align-items-center justify-content-between border-e9ebec px-3 pb-3">
               <h6 className="mb-0 source-chart-h6">My Tasks</h6>
-              <div style={{ fontSize: "12px", color: "#878a99" }}>
+              <div style={{ fontSize: "12px",}} className="color-878a99">
                 All Tasks <MdKeyboardArrowDown />
               </div>
             </div>
@@ -650,8 +649,8 @@ const Projects = () => {
                         </td>
 
                         <td
-                          className="text-nowrap"
-                          style={{ fontSize: "13px", color: "#818799" }}
+                          className="fs-13 text-nowrap"
+                          style={{ color: "#818799" }}
                         >
                           {item.deadline}
                         </td>
@@ -689,8 +688,7 @@ const Projects = () => {
               </table>
             </div>
             <p
-              className="text-center text-decoration-underline mb-0"
-              style={{ color: "#878a99", fontSize: "13px" }}
+              className="text-center fs-13 text-decoration-underline mb-0 color-878a99"
             >
               Load More
             </p>
@@ -700,7 +698,7 @@ const Projects = () => {
           <div className="takreeban-bg py-2 shadow-sm rounded-1 liusvma au0rfna">
             <div className="d-flex align-items-center justify-content-between border-e9ebec px-3 pb-3 py-2">
               <h6 className="mb-0 source-chart-h6">Team Members</h6>
-              <div style={{ fontSize: "13.2px", color: "#878a99" }}>
+              <div style={{ fontSize: "13.2px", }} className="color-878a99">
                 <span className="fw-semibold">SORT BY: </span>
                 Last 30 Days <MdKeyboardArrowDown />
               </div>
@@ -737,8 +735,8 @@ const Projects = () => {
                               {item.name}
                             </p>
                             <p
-                              className="mb-0"
-                              style={{ fontSize: "12.5px", color: "#878a99" }}
+                              className="mb-0 color-878a99"
+                              style={{ fontSize: "12.5px",}}
                             >
                               {item.role}
                             </p>
@@ -755,7 +753,7 @@ const Projects = () => {
                           </span>
                         </td>
                         <td>
-                          <p className="mb-0" style={{ fontSize: "13px" }}>
+                          <p className="mb-0 fs-13">
                             {item.tasks}
                           </p>
                         </td>
@@ -787,7 +785,7 @@ const Projects = () => {
           <div className="takreeban-bg pt-2 pb-3 shadow-sm rounded-1 liusvma aunabvail">
             <div className="d-flex align-items-center justify-content-between border-e9ebec px-3 pb-3 py-2">
               <h6 className="mb-0 source-chart-h6">Chat</h6>
-              <div style={{ fontSize: "13.2px", color: "#878a99" }}>
+              <div className="color-878a99" style={{ fontSize: "13.2px",}}>
                 <IoSettingsOutline className="me-2" />
                 Setting <MdKeyboardArrowDown />
               </div>
@@ -799,8 +797,7 @@ const Projects = () => {
                     Good morning 😊
                   </div>
                   <HiOutlineDotsVertical
-                    className="mt-1 faomafva"
-                    color="#878a99"
+                    className="mt-1 faomafva color-878a99"
                   />
                 </div>
                 <div className="d-flex gap-2">
@@ -810,11 +807,9 @@ const Projects = () => {
                     className="rounded-circle"
                     alt=""
                   />
-                  <span
+                  <span className="color-878a99"
                     style={{
-                      color: "#878a99",
                       fontSize: "11.5px",
-                      alignSelf: "end",
                       fontWeight: "430",
                     }}
                   >
@@ -825,8 +820,7 @@ const Projects = () => {
               <div className="d-flex flex-column align-items-end mt-3 oahunvna">
                 <div className="d-flex gap-1">
                   <HiOutlineDotsVertical
-                    className="mt-1 fafafanfanfa"
-                    color="#878a99"
+                    className="mt-1 fafafanfanfa color-878a99"
                   />
                   <div className="py-2 pe-2 ps-4 second_chat_msg">
                     <p className="mb-0">Good morning, How are you?</p>
@@ -835,11 +829,9 @@ const Projects = () => {
                 </div>
                 <div className="d-flex align-items-center gap-1 mt-2">
                   <LiaCheckDoubleSolid size={14} color="#0ab7b9" />
-                  <span
+                  <span className="align-self-end color-878a99"
                     style={{
-                      color: "#878a99",
                       fontSize: "11.5px",
-                      alignSelf: "end",
                       fontWeight: "430",
                     }}
                   >
@@ -854,8 +846,7 @@ const Projects = () => {
                     AM
                   </div>
                   <HiOutlineDotsVertical
-                    className="mt-1 nfaanananfa"
-                    color="#878a99"
+                    className="mt-1 nfaanananfa color-878a99"
                   />
                 </div>
                 <div className="d-flex gap-1 anfafha">
@@ -864,8 +855,7 @@ const Projects = () => {
                     store. I have to buy some presents for my parents 🎁.
                   </div>
                   <HiOutlineDotsVertical
-                    className="mt-1 nvaloaj"
-                    color="#878a99"
+                    className="mt-1 nvaloaj color-878a99"
                   />
                 </div>
                 <div className="d-flex gap-2">
@@ -875,11 +865,9 @@ const Projects = () => {
                     className="rounded-circle"
                     alt=""
                   />
-                  <span
+                  <span className="align-self-end color-878a99"
                     style={{
-                      color: "#878a99",
                       fontSize: "11.5px",
-                      alignSelf: "end",
                       fontWeight: "430",
                     }}
                   >
@@ -890,8 +878,7 @@ const Projects = () => {
               <div className="d-flex flex-column align-items-end mt-3 oahunvna">
                 <div className="d-flex gap-1">
                   <HiOutlineDotsVertical
-                    className="mt-1 fafafanfanfa"
-                    color="#878a99"
+                    className="mt-1 fafafanfanfa color-878a99"
                   />
                   <div className="py-2 pe-2 ps-4 sixth_chat_msg">
                     <p className="mb-0">Wow that's great</p>
@@ -899,11 +886,9 @@ const Projects = () => {
                 </div>
                 <div className="d-flex align-items-center gap-1 mt-2">
                   <LiaCheckDoubleSolid size={14} color="#0ab7b9" />
-                  <span
+                  <span className="align-self-end color-878a99"
                     style={{
-                      color: "#878a99",
                       fontSize: "11.5px",
-                      alignSelf: "end",
                       fontWeight: "430",
                     }}
                   >
@@ -951,11 +936,9 @@ const Projects = () => {
                     className="rounded-circle"
                     alt=""
                   />
-                  <span
+                  <span className="color-878a99 align-self-end"
                     style={{
-                      color: "#878a99",
                       fontSize: "11.5px",
-                      alignSelf: "end",
                       fontWeight: "430",
                     }}
                   >
@@ -978,7 +961,7 @@ const Projects = () => {
           <div className="takreeban-bg pt-2 pb-3 shadow-sm rounded-1 liusvma aunabvail">
             <div className="d-flex align-items-center justify-content-between border-e9ebec px-3 pb-3 py-2">
               <h6 className="mb-0 source-chart-h6">Projects Status</h6>
-              <div style={{ fontSize: "13.2px", color: "#878a99" }}>
+              <div style={{ fontSize: "13.2px",}} className="color-878a99">
                 All Time <MdKeyboardArrowDown />
               </div>
             </div>
@@ -989,8 +972,8 @@ const Projects = () => {
               <h3 className="home-sec-2-box-h5 mb-0">258</h3>
               <div className="d-flex flex-column justify-content-center">
                 <p
-                  className="mb-0"
-                  style={{ fontSize: "13.5px", color: "#878a99" }}
+                  className="mb-0 color-878a99"
+                  style={{ fontSize: "13.5px", }}
                 >
                   Total Projects
                 </p>
@@ -1025,15 +1008,14 @@ const Projects = () => {
                     }}
                   />
                   <span
-                    className="me-auto"
-                    style={{ fontSize: "13px", minWidth: "110px" }}
+                    className="fs-13 me-auto"
+                    style={{  minWidth: "110px" }}
                   >
                     {item.label}
                   </span>
                   <span
-                    className=" text-center"
+                    className=" text-center fs-13"
                     style={{
-                      fontSize: "13px",
                       minWidth: "100px",
                       color: "#8b919f",
                     }}

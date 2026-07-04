@@ -408,7 +408,7 @@ const HorizontalNavbar = ({ toggleFullScreen, toggleTheme, themeSwitch }) => {
               >
                 <img width={34} className="rounded-5" src={avater_1} alt="" />
                 <div className="d-flex justify-content-center flex-column">
-                  <p className="mb-0 anna-adme" style={{ fontSize: "13px" }}>
+                  <p className="mb-0 anna-adme fs-13" >
                     Anna Adame
                   </p>
                   <p style={{ fontSize: "12px" }} className="mb-0 r-c-2">

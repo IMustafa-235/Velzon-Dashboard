@@ -29,16 +29,15 @@ const NftProductCard = ({ nftCard }) => {
         >
           <div className="w-100 d-flex gap-1 flex-column align-items-start">
             <div className="w-100 d-flex align-items-start gap-1 justify-content-between">
-              <Link to="/nft-item-details" style={{textDecoration:"none"}}>
-              <p
-                style={{
-                  fontSize: "15px",
-                  fontWeight: "401",
-                }}
-                className="mb-0 text-truncate nsananvakn text-start"
-              >
-                {nftCard.name}
-              </p>
+              <Link to="/nft-item-details" style={{ textDecoration: "none" }}>
+                <p
+                  style={{
+                    fontSize: "15px",
+                  }}
+                  className="mb-0 text-truncate nsananvakn text-start font-weight-401"
+                >
+                  {nftCard.name}
+                </p>
               </Link>
 
               <div className="d-flex align-items-center gap-1 pt-1">
@@ -61,18 +60,15 @@ const NftProductCard = ({ nftCard }) => {
             </p>
           </div>
         </div>
-        <div
-          className="d-flex justify-content-between align-items-center pb-2 mt-3 px-3"
-          style={{ fontSize: "13px" }}
-        >
+        <div className="d-flex justify-content-between align-items-center pb-2 mt-3 px-3 fs-13">
           <div className="d-flex align-items-center gap-1">
             <RiPriceTag3Fill color="#f7b84b" />
             <p className="mb-0">
               <span>Highest</span>{" "}
-              <span style={{ fontWeight: "401" }}>{nftCard.highest}</span>
+              <span className="font-weight-401">{nftCard.highest}</span>
             </p>
           </div>
-          <p className="mb-0" style={{ color: "#516194", fontWeight: "401" }}>
+          <p className="mb-0 font-weight-401" style={{ color: "#516194", }}>
             {nftCard.eth}
           </p>
         </div>

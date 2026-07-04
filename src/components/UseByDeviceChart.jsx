@@ -87,7 +87,6 @@ const DeviceUsersChart = () => {
               gap: "8px",
             }}
           >
-            {/* Desktop / Mobile / Tablet Users */}
             <div
               style={{
                 flex: 1,
@@ -118,8 +117,6 @@ const DeviceUsersChart = () => {
                 {item.label}
               </span>
             </div>
-
-            {/* 78.56k / 105.02k / 42.89k */}
             <div
               style={{
                 width: "90px",
@@ -137,7 +134,6 @@ const DeviceUsersChart = () => {
               <span>{item.value}</span>
             </div>
 
-            {/* 2.08% / 10.52% / 7.36% */}
             <div
               style={{
                 width: "80px",

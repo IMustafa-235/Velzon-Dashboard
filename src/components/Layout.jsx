@@ -20,7 +20,6 @@ const Layout = () => {
 
   const containerRef = useRef();
 
-  
   const toggleFullScreen = () => {
     if (!document.fullscreenElement) {
       containerRef.current.requestFullscreen();

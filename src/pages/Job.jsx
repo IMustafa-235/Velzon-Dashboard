@@ -306,11 +306,9 @@ const Job = () => {
                 >
                   <div className="d-flex flex-column justify-content-center gap-2 py-4 px-3 w-50 aurma0">
                     <p
-                      className="mb-0"
+                      className="mb-0 fs-13 font-weight-401"
                       style={{
                         color: "#8e939f",
-                        fontSize: "13px",
-                        fontWeight: "401",
                       }}
                     >
                       {item.text}
@@ -384,8 +382,8 @@ const Job = () => {
                             />
                           </div>
                           <p
-                            className="mb-0 home-sec-2-box-h5 text-nowrap"
-                            style={{ fontSize: "13px", fontWeight: "400" }}
+                            className="fs-13 mb-0 home-sec-2-box-h5 text-nowrap"
+                            style={{  fontWeight: "400" }}
                           >
                             {item.name}
                           </p>
@@ -478,8 +476,7 @@ const Job = () => {
                     {item.number}
                   </p>
                   <p
-                    className="mb-0 chart-pfka text-center"
-                    style={{ fontSize: "13px" }}
+                    className="mb-0 chart-pfka text-center fs-13"
                   >
                     {item.name}
                   </p>
@@ -497,8 +494,8 @@ const Job = () => {
                   to="/job-candidate-lists"
                 >
                   <div
-                    className="d-flex align-items-center gap-2"
-                    style={{ fontSize: "13px", color: "#33416e" }}
+                    className="fs-13 d-flex align-items-center gap-2"
+                    style={{ color: "#33416e" }}
                   >
                     <span>View All</span> <FaArrowRight size={10} />
                   </div>
@@ -542,13 +539,11 @@ const Job = () => {
                                     alt=""
                                   />
                                   <p
-                                    className="mb-0 text-nowrap"
-                                    style={{ fontSize: "13px" }}
+                                    className="mb-0 text-nowrap fs-13"
                                   >
                                     <span>{item.display_name}</span>
                                     <span
-                                      className="ms-1"
-                                      style={{ color: "#878a99" }}
+                                      className="ms-1 color-878a99"
                                     >
                                       {item.user_name}
                                     </span>
@@ -570,14 +565,12 @@ const Job = () => {
                     alt=""
                   />
                   <p
-                    className="home-sec-2-box-h5 mb-0"
-                    style={{ fontWeight: "401" }}
+                    className="home-sec-2-box-h5 mb-0 font-weight-401"
                   >
                     {popularCandidateName}
                   </p>
                   <p
-                    className="mb-0"
-                    style={{ fontSize: "13px", color: "#878a99" }}
+                    className="fs-13 mb-0 color-878a99"
                   >
                     {popularCandidateProfession}
                   </p>
@@ -630,14 +623,12 @@ const Job = () => {
                 </div>
                 <div className="d-flex flex-column justify-content-center gap-2">
                   <p
-                    className="mb-0 home-sec-2-box-h5"
-                    style={{ fontWeight: "401" }}
+                    className="mb-0 home-sec-2-box-h5 font-weight-401"
                   >
                     Invite your friends to Velzon
                   </p>
                   <p
-                    className="mb-0"
-                    style={{ fontSize: "13px", color: "#878a99" }}
+                    className="fs-13 mb-0 color-878a99"
                   >
                     Nor again is there anyone who loves or pursues or desires to
                     obtain pain of itself, because it is pain, but because

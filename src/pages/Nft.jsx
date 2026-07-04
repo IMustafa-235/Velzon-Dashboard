@@ -335,8 +335,8 @@ const Nft = () => {
                         <span style={{ color: "#0ab39c" }}>NFTs.</span>
                       </p>
                       <p
-                        className="mb-0"
-                        style={{ fontSize: "11.5px", color: "#878a99" }}
+                        className="mb-0 color-878a99"
+                        style={{ fontSize: "11.5px", }}
                       >
                         The world's first and largest digital marketplace.
                       </p>
@@ -369,10 +369,9 @@ const Nft = () => {
                         <BiDollarCircle size={22} />
                       </div>
                       <p
-                        className="mb-0"
+                        className="mb-0 color-878a99"
                         style={{
                           fontSize: "11.5px",
-                          color: "#878a99",
                           fontWeight: "420",
                         }}
                       >
@@ -397,8 +396,8 @@ const Nft = () => {
                       3.96 %
                     </div>
                     <p
-                      className="mb-0"
-                      style={{ color: "#878a99", fontSize: "11.5px" }}
+                      className="color-878a99 mb-0"
+                      style={{ fontSize: "11.5px" }}
                     >
                       vs. previous month
                     </p>
@@ -417,10 +416,9 @@ const Nft = () => {
                         <BiDollarCircle size={22} />
                       </div>
                       <p
-                        className="mb-0"
+                        className="mb-0 color-878a99"
                         style={{
                           fontSize: "11.5px",
-                          color: "#878a99",
                           fontWeight: "420",
                         }}
                       >
@@ -445,8 +443,8 @@ const Nft = () => {
                       16.24 %
                     </div>
                     <p
-                      className="mb-0"
-                      style={{ color: "#878a99", fontSize: "11.5px" }}
+                      className="color-878a99 mb-0"
+                      style={{  fontSize: "11.5px" }}
                     >
                       vs. previous month
                     </p>
@@ -496,8 +494,7 @@ const Nft = () => {
                         {item.number?.includes("M") && "M"}
                       </p>
                       <p
-                        className="mb-0 chart-pfka text-center"
-                        style={{ fontSize: "13px" }}
+                        className="mb-0 chart-pfka text-center fs-13"
                       >
                         {item.name}
                       </p>
@@ -552,8 +549,8 @@ const Nft = () => {
                     </p>
                   </div>
                   <p
-                    className="mb-0"
-                    style={{ color: "#878a99", fontSize: "12px" }}
+                    className="color-878a99 mb-0"
+                    style={{ fontSize: "12px" }}
                   >
                     NFT art is a digital asset that is collectable, unique, and
                     non-transferrable, Cortes explained Every NFT is unique
@@ -564,8 +561,8 @@ const Nft = () => {
                   <div className="d-flex align-items-start justify-content-between">
                     <div className="d-flex flex-column justify-content-center">
                       <p
-                        className="mb-0"
-                        style={{ fontSize: "12.5px", color: "#878a99" }}
+                        className="mb-0 color-878a99"
+                        style={{ fontSize: "12.5px",  }}
                       >
                         Current Bid
                       </p>
@@ -578,8 +575,8 @@ const Nft = () => {
                     </div>
                     <div className="d-flex flex-column justify-content-center">
                       <p
-                        className="mb-0"
-                        style={{ fontSize: "12.5px", color: "#878a99" }}
+                        className="mb-0 color-878a99"
+                        style={{ fontSize: "12.5px", }}
                       >
                         Highest Bid
                       </p>
@@ -626,9 +623,7 @@ const Nft = () => {
                 <h6 className="mb-0 source-chart-h6">History of Bids</h6>
                 <Link to="/nft-item-details" className="text-decoration-none">
                   <div
-                    className="d-flex align-items-center gap-2"
-                    style={{ fontSize: "13px", color: "#878a99" }}
-                  >
+                    className="fs-13 d-flex align-items-center gap-2 color-878a99">
                     <span>See All</span> <FaArrowRight size={12} />
                   </div>
                 </Link>
@@ -652,8 +647,7 @@ const Nft = () => {
                             {item.name}
                           </p>
                           <p
-                            className="mb-0"
-                            style={{ fontSize: "13px", color: "#878a99" }}
+                            className="fs-13 mb-0 color-878a99"
                           >
                             {item.userName}
                           </p>
@@ -732,18 +726,17 @@ const Nft = () => {
                         style={{ maxWidth: "100px" }}
                       >
                         <p
-                          className="mb-0 a295lkmv"
+                          className="mb-0 a295lkmv font-weight-401"
                           style={{
                             fontSize: "13.5px",
                             lineHeight: "17px",
-                            fontWeight: "401",
                           }}
                         >
                           {item.title}
                         </p>
                         <p
-                          className="mb-0"
-                          style={{ fontSize: "12px", color: "#878a99" }}
+                          className="mb-0 color-878a99"
+                          style={{ fontSize: "12px", }}
                         >
                           {item.sales}
                         </p>
@@ -753,18 +746,17 @@ const Nft = () => {
                       <Sparkline chart={item.chartData} status={item.status} />
                       <div className="d-flex flex-column justify-content-center gap-1">
                         <p
-                          className="mb-0"
+                          className="mb-0 font-weight-401"
                           style={{
                             fontSize: "13.5px",
                             lineHeight: "17px",
-                            fontWeight: "401",
                           }}
                         >
                           {item.totalUSD}
                         </p>
                         <p
-                          className="mb-0 a295lkmv"
-                          style={{ fontSize: "12px", color: "#878a99" }}
+                          className="mb-0 a295lkmv color-878a99"
+                          style={{ fontSize: "12px", }}
                         >
                           Total USD
                         </p>
@@ -782,7 +774,7 @@ const Nft = () => {
               <h6 className="mb-0 source-chart-h6">Recent NFTs</h6>
               <div style={{ fontSize: "12px" }}>
                 <span className="fw-semibold">SORT BY: </span>
-                <span style={{ color: "#878a99" }}>Popular</span>{" "}
+                <span className="color-878a99">Popular</span>{" "}
                 <MdKeyboardArrowDown color="#878a99" />
               </div>
             </div>
@@ -813,11 +805,7 @@ const Nft = () => {
                               />
                               <div className="d-flex flex-column justify-content-center">
                                 <p
-                                  className="mb-0 nsananvakn text-nowrap"
-                                  style={{
-                                    fontSize: "13px",
-                                    fontWeight: "401",
-                                  }}
+                                  className="mb-0 nsananvakn text-nowrap fs-13 font-weight-401"
                                 >
                                   {item.name}
                                 </p>
@@ -833,7 +821,7 @@ const Nft = () => {
                           <td>
                             <div className="d-flex align-items-center gap-2">
                               <img src={item.volume_img} width={24} alt="" />
-                              <p className="mb-0" style={{ fontSize: "13px" }}>
+                              <p className="mb-0 fs-13">
                                 {item.volume}
                               </p>
                             </div>
@@ -848,8 +836,8 @@ const Nft = () => {
                               </span>
                             </div>
                           </td>
-                          <td style={{ fontSize: "13px" }}>{item.creators}</td>
-                          <td style={{ fontSize: "13px" }}>{item.items}</td>
+                          <td className="fs-13">{item.creators}</td>
+                          <td className="fs-13">{item.items}</td>
                         </tr>
                       );
                     })}
@@ -1005,8 +993,8 @@ const Nft = () => {
                             <div className="d-flex align-items-center gap-1">
                               <FaEthereum size={13} color="#405189" />
                               <p
-                                className="mb-0"
-                                style={{ color: "#9194a1", fontSize: "13px" }}
+                                className="mb-0 fs-13"
+                                style={{ color: "#9194a1",  }}
                               >
                                 {item.eth}
                               </p>

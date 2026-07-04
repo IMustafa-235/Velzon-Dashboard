@@ -125,11 +125,7 @@ const AudienceMetricsChart = () => {
           display: "flex",
           justifyContent: "space-between",
         }}
-      >
-       
-
-
-      </div>
+      ></div>
 
       <div
         style={{
@@ -137,8 +133,7 @@ const AudienceMetricsChart = () => {
           gridTemplateColumns: "repeat(3, 1fr)",
           gap: "20px",
         }}
-      >
-      </div>
+      ></div>
 
       <Chart options={options} series={series} type="bar" height={300} />
 

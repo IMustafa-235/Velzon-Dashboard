@@ -21,8 +21,8 @@ const Error = () => {
           <h4 className="m-0">SORRY PAGE NOT FOUND</h4>
 
           <p
-            className="m-0"
-            style={{ fontSize: "13px", color: "#8794a2" }}
+            className="fs-13 m-0"
+            style={{ color: "#8794a2" }}
           >
             The page you are looking for not available!
           </p>

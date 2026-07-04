@@ -33,27 +33,21 @@ const ApexChart = () => {
         },
       },
 
-      // Colors (fill background)
       fill: {
         opacity: 0.2,
         colors: ["#ecc7c0", "#eedfc3", "#afddd7"],
       },
 
-      // Border / line colors
       stroke: {
         width: 2,
         colors: ["#ea6246", "#f4b64a", "#09a98c"],
       },
-
-      // Main series colors
       colors: ["#f4b64a", "#ea6246", "#09a98c"],
 
       markers: {
         size: 0,
         strokeColors: ["#f4b64a", "#ea6246", "#09a98c"],
       },
-
-      // Legend styling (Pending / Loss / Won)
       legend: {
         labels: {
           colors: "#878aa6",

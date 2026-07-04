@@ -39,7 +39,7 @@ const SparklineChart = ({ chart, status }) => {
       show: false,
     },
   };
-  const series = [{ name: "Data", data:chart }];
+  const series = [{ name: "Data", data: chart }];
 
   return (
     <Chart

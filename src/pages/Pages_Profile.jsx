@@ -158,9 +158,8 @@ const Pages_Profile = () => {
             <div className="d-flex flex-column justify-content-center pt-2">
               <h4 className="mb-0 text-white">Anna Adame</h4>
               <p
-                className="mb-0"
+                className="mb-0 fs-13"
                 style={{
-                  fontSize: "13px",
                   color: "#d0d4cf",
                   paddingTop: "2px",
                 }}
@@ -169,8 +168,8 @@ const Pages_Profile = () => {
               </p>
               <div className="d-flex gap-3 mt-3 aurnva">
                 <div
-                  className="d-flex align-items-center gap-1"
-                  style={{ fontSize: "13px", color: "#99a2b2" }}
+                  className="d-flex align-items-center gap-1 fs-13"
+                  style={{ color: "#99a2b2" }}
                 >
                   <RiMapPinUserLine
                     size={16}
@@ -180,8 +179,8 @@ const Pages_Profile = () => {
                   <span>California, United States</span>
                 </div>
                 <div
-                  className="d-flex align-items-center gap-1"
-                  style={{ fontSize: "13px", color: "#99a2b2" }}
+                  className="fs-13 d-flex align-items-center gap-1"
+                  style={{color: "#99a2b2" }}
                 >
                   <PiBuildingOffice
                     size={16}
@@ -197,8 +196,8 @@ const Pages_Profile = () => {
             <div className="d-flex flex-column align-items-center gap-1">
               <h5 className="mb-0 text-white">24.3K</h5>
               <p
-                className="mb-0"
-                style={{ fontSize: "14px", color: "#9da5bd" }}
+                className="fs-13 mb-0"
+                style={{ color: "#9da5bd" }}
               >
                 Followers
               </p>
@@ -263,8 +262,7 @@ const Pages_Profile = () => {
           </div>
           <Link to="/pages-profile-settings" style={{textDecoration:"none"}}>
           <button
-            className="d-flex justify-content-center align-items-center gap-2 fahaafpkfak rounded-1 mt-3 mt-md-0 px-3 py-2 border-0 text-white apoumvaj"
-            style={{ fontSize: "13px" }}
+            className="d-flex justify-content-center align-items-center gap-2 fahaafpkfak rounded-1 mt-3 mt-md-0 px-3 py-2 border-0 text-white apoumvaj fs-13"
           >
             <FiEdit /> Edit Profile
           </button>
@@ -310,8 +308,8 @@ const Pages_Profile = () => {
                           {item.type}
                         </p>
                         <p
-                          className="mb-0"
-                          style={{ fontSize: "13.5px", color: "#878a99" }}
+                          className="mb-0 color-878a99"
+                          style={{ fontSize: "13.5px", }}
                         >
                           {item.value}
                         </p>
@@ -390,14 +388,14 @@ const Pages_Profile = () => {
                           />
                           <div className="d-flex flex-column justify-content-center gap-1">
                             <p
-                              className="mb-0 home-sec-2-box-h5"
-                              style={{ fontSize: "14px", fontWeight: "401" }}
+                              className="mb-0 home-sec-2-box-h5 font-weight-401"
+                              style={{ fontSize: "14px", }}
                             >
                               {item.name}
                             </p>
                             <p
-                              className="mb-0"
-                              style={{ fontSize: "13px", color: "#878aa6" }}
+                              className="fs-13 mb-0"
+                              style={{  color: "#878aa6" }}
                             >
                               {item.passion}
                             </p>
@@ -435,22 +433,19 @@ const Pages_Profile = () => {
 
                         <div className="flex-grow-1" style={{ minWidth: 0 }}>
                           <p
-                            className="mb-0 home-sec-2-box-h5"
+                            className="mb-0 home-sec-2-box-h5 font-weight-401 w-100 overflow-hidden"
                             style={{
                               fontSize: "14px",
-                              fontWeight: 401,
                               whiteSpace: "nowrap",
-                              overflow: "hidden",
                               textOverflow: "ellipsis",
-                              width: "100%",
                             }}
                           >
                             {item.post_text}
                           </p>
 
                           <p
-                            className="mb-0 mt-1"
-                            style={{ fontSize: "13px", color: "#878aa6" }}
+                            className="fs-13 mb-0 mt-1"
+                            style={{ color: "#878aa6" }}
                           >
                             {item.date}
                           </p>
@@ -464,14 +459,14 @@ const Pages_Profile = () => {
             <div className="d-flex flex-column gap-4 aoiurnva9vn">
               <div className="shadow-sm rounded-1 p-3 takreeban-bg">
                 <h6 className="home-sec-2-box-h5 mb-3">About</h6>
-                <p style={{ fontSize: "13px" }}>
+                <p className="fs-13">
                   Hi I'm Anna Adame, It will be as simple as Occidental; in
                   fact, it will be Occidental. To an English person, it will
                   seem like simplified English, as a skeptical Cambridge friend
                   of mine told me what Occidental is European languages are
                   members of the same family.
                 </p>
-                <p style={{ fontSize: "13px" }}>
+                <p className="fs-13">
                   You always want to make sure that your fonts work well
                   together and try to limit the number of fonts you use to three
                   or less. Experiment and play around with the fonts that you
@@ -494,12 +489,12 @@ const Pages_Profile = () => {
                       <FaUserTie />
                     </div>
                     <div>
-                      <p className="mb-0" style={{ fontSize: "13px" }}>
+                      <p className="mb-0 fs-13">
                         Designation :
                       </p>
                       <p
-                        className="mb-0 mt-1 r-c-4"
-                        style={{ fontSize: "12.8px", fontWeight: "401" }}
+                        className="mb-0 mt-1 r-c-4 font-weight-401"
+                        style={{ fontSize: "12.8px", }}
                       >
                         Lead Designer / Developer
                       </p>
@@ -517,12 +512,11 @@ const Pages_Profile = () => {
                       <FiGlobe />
                     </div>
                     <div>
-                      <p className="mb-0" style={{ fontSize: "13px" }}>
-                        Website :
+                      <p className="fs-13 mb-0">
+                        Website : 
                       </p>
                       <p
-                        className="mb-0 mt-1 vaurngaj fw-semibold"
-                        style={{ fontSize: "13px" }}
+                        className="mb-0 mt-1 vaurngaj fw-semibold fs-13"
                       >
                         www.velzon.com
                       </p>
@@ -616,7 +610,7 @@ const Pages_Profile = () => {
         <div className={`${projects ? "d-block" : "d-none"}`}>
           <div className="rounded-1 shadow-sm p-3 takreeban-bg">
             <Profile_Project_Part/>
-            <div className="d-flex justify-content-center pt-4 gap-2" style={{fontSize:"13px"}}>
+            <div className="d-flex justify-content-center pt-4 gap-2 fs-13">
               <button className="rounded-1 takreeban-bg location-heading-parent home-sec-2-box-h5" style={{padding:"4px 11px"}}><MdKeyboardArrowLeft/></button>
               <button className="rounded-1 takreeban-bg location-heading-parent home-sec-2-box-h5 text-white atoyajfali" style={{padding:"4px 11px",}}>1</button>
               <button className="rounded-1 takreeban-bg location-heading-parent home-sec-2-box-h5" style={{padding:"4px 11px"}}>2</button>

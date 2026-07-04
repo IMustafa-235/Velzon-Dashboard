@@ -51,16 +51,7 @@ const PopularityChart = () => {
     },
 
     xaxis: {
-      categories: [
-        "Jan",
-        "Feb",
-        "Mar",
-        "Apr",
-        "May",
-        "Jun",
-        "Jul",
-        "Aug",
-      ],
+      categories: ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug"],
 
       axisBorder: {
         show: true,
@@ -195,12 +186,7 @@ const PopularityChart = () => {
         </div>
       </div>
 
-      <Chart
-        options={options}
-        series={series}
-        type="line"
-        height={220}
-      />
+      <Chart options={options} series={series} type="line" height={220} />
     </div>
   );
 };

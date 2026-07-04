@@ -128,8 +128,8 @@ const Pages_Profile_Accordian = () => {
                 <FiImage className="mt-1" color="#f06548" />
                 <div>
                   <p
-                    className="vaurngaj mb-0"
-                    style={{ fontSize: "13px", fontWeight: "401" }}
+                    className="fs-13 vaurngaj mb-0"
+                    style={{ fontWeight: "401" }}
                   >
                     Business Template - UI/UX design
                   </p>
@@ -145,8 +145,8 @@ const Pages_Profile_Accordian = () => {
                 <RiFileZipLine className="mt-1" color="#299cdb" />
                 <div>
                   <p
-                    className="vaurngaj mb-0"
-                    style={{ fontSize: "13px", fontWeight: "401" }}
+                    className="fs-13 vaurngaj mb-0"
+                    style={{ fontWeight: "401" }}
                   >
                     Bank Management System - PSD
                   </p>
@@ -342,9 +342,8 @@ const Pages_Profile_Accordian = () => {
                 alt=""
               />
               <div
-                className="rounded-circle px-2 d-flex justify-content-center align-items-center text-white"
+                className="rounded-circle px-2 d-flex justify-content-center align-items-center text-white fs-13"
                 style={{
-                  fontSize: "13px",
                   background: "#405189",
                   marginLeft: "-10px",
                   border: "2px solid white",

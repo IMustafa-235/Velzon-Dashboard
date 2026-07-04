@@ -91,18 +91,16 @@ const SignUp = () => {
               <p className="subtitle">Sign in to continue to Velzon.</p>
 
               <div className="mb-3">
-              <label style={{ fontSize: "13px" }}>Email <span style={{fontStyle:"italic", color:"#f06f59"}}>*</span></label>
-                <input className="sign-form-input"
-                  style={{ fontSize: "13px" }}
+              <label className="fs-13">Email <span style={{fontStyle:"italic", color:"#f06f59"}}>*</span></label>
+                <input className="sign-form-input fs-13"
                   type="email"
                   placeholder="Enter email address"
                 />
               </div>
         
               <div className="mb-3">
-                <label style={{ fontSize: "13px" }}>Username <span style={{fontStyle:"italic", color:"#f06f59"}}>*</span></label>
-                <input className="sign-form-input"
-                  style={{ fontSize: "13px" }}
+                <label className="fs-13">Username <span style={{fontStyle:"italic", color:"#f06f59"}}>*</span></label>
+                <input className="sign-form-input fs-13"
                   type="text"
                   placeholder="Enter username"
                 />
@@ -110,12 +108,11 @@ const SignUp = () => {
 
               <div className="mb-3">
                 <div className="label-row">
-                  <label style={{ fontSize: "13px" }}>Password</label>
+                  <label className="fs-13">Password</label>
                   <a href="/">Forgot password?</a>
                 </div>
                 <div className="position-relative">
-                  <input className="sign-form-input"
-                    style={{ fontSize: "13px" }}
+                  <input className="sign-form-input fs-13"
                     type={shown ? "text" : "password"}
                     placeholder="Enter password"
                   />
@@ -142,7 +139,7 @@ const SignUp = () => {
 
               <div className="social-wrapper d-flex align-items-center justify-content-center gap-4">
                 <div className="line-signup"></div>
-                <p className="mb-0" style={{ fontSize: "13px", color:"#878a99" }}>
+                <p className="mb-0 fs-13 color-878a99">
                   Create account with
                 </p>
                 <div className="line-signup"></div>

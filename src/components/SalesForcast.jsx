@@ -21,7 +21,7 @@ const ForecastChart = () => {
     plotOptions: {
       bar: {
         horizontal: false,
-        columnWidth: "60%", // 🔥 slightly increased to reduce gap feel
+        columnWidth: "60%",
         borderRadius: 0,
       },
     },
@@ -29,7 +29,7 @@ const ForecastChart = () => {
     states: {
       hover: {
         filter: {
-          type: "none", // 🔥 prevents extra spacing/visual shift on hover
+          type: "none",
         },
       },
     },
@@ -50,7 +50,7 @@ const ForecastChart = () => {
 
     xaxis: {
       categories: [""],
-      tickPlacement: "between", // 🔥 improves tight grouping feel
+      tickPlacement: "between",
 
       labels: {
         show: false,

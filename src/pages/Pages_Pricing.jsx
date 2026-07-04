@@ -207,8 +207,8 @@ const Pages_Pricing = () => {
           Plans & Pricing
         </h4>
         <p
-          className="mt-1 text-center mb-4 px-4"
-          style={{ color: "#878a99", fontSize: "15px" }}
+          className="mt-1 text-center mb-4 px-4 color-878a99"
+          style={{fontSize: "15px" }}
         >
           Simple pricing. No hidden fees. Advanced features for you business.
         </p>
@@ -299,24 +299,14 @@ const Pages_Pricing = () => {
                       </h4>
 
                       <p
-                        className={`mb-0 ${monthlyData ? "d-block" : "d-none"}`}
-                        style={{
-                          fontSize: "13px",
-                          color: "#878a99",
-                          fontWeight: "401",
-                        }}
+                        className={`mb-0 color-878a99 fs-13 font-weight-401 ${monthlyData ? "d-block" : "d-none"}`}
                       >
                         {item.time_limit}
                       </p>
                       <p
-                        className={`mb-0 ${
+                        className={`mb-0 fs-13 font-weight-401 color-878a99 ${
                           AnnuallyData ? "d-block" : "d-none"
                         }`}
-                        style={{
-                          fontSize: "13px",
-                          color: "#878a99",
-                          fontWeight: "401",
-                        }}
                       >
                         {item.annual_time}
                       </p>
@@ -324,8 +314,7 @@ const Pages_Pricing = () => {
                   </div>
 
                   <p
-                    className="mt-3 mb-4"
-                    style={{ color: "#878a99", fontSize: "13px" }}
+                    className="mt-3 mb-4 fs-13 color-878a99"
                   >
                     {item.para}
                   </p>
@@ -350,7 +339,7 @@ const Pages_Pricing = () => {
                           )}
                         </div>
 
-                        <p className="mb-0" style={{ fontSize: "13px" }}>
+                        <p className="mb-0 fs-13">
                           {facility.bold && (
                             <span className="fw-semibold">
                               {facility.bold}{" "}
@@ -382,8 +371,8 @@ const Pages_Pricing = () => {
           Choose the plan that's right for you
         </h4>
         <p
-          className="mt-1 text-center mb-4 px-4"
-          style={{ color: "#878a99", fontSize: "15px" }}
+          className="mt-1 text-center mb-4 px-4 color-878a99"
+          style={{  fontSize: "15px" }}
         >
           Simple pricing. No hidden fees. Advanced features for you business.
         </p>
@@ -411,8 +400,8 @@ const Pages_Pricing = () => {
                         Basic Plan
                       </p>
                       <p
-                        className="mb-0"
-                        style={{ fontSize: "13.5px", color: "#878a99" }}
+                        className="mb-0 color-878a99"
+                        style={{ fontSize: "13.5px", }}
                       >
                         For Startup
                       </p>
@@ -436,12 +425,7 @@ const Pages_Pricing = () => {
                     </h4>
 
                     <p
-                      className={`mb-0 ${monthlyData ? "d-block" : "d-none"}`}
-                      style={{
-                        fontSize: "13px",
-                        color: "#878a99",
-                        fontWeight: "401",
-                      }}
+                      className={`mb-0 fs-13 font-weight-401 color-878a99 ${monthlyData ? "d-block" : "d-none"}`}
                     >
                       {item.time_limit}
                     </p>
@@ -468,8 +452,7 @@ const Pages_Pricing = () => {
                         </div>
 
                         <p
-                          className="mb-0"
-                          style={{ fontSize: "13px", color: "#878a99" }}
+                          className="fs-13 mb-0 color-878a99"
                         >
                           {facility.bold && (
                             <span className="fw-semibold">
@@ -502,8 +485,8 @@ const Pages_Pricing = () => {
           Simple Pricing Plan
         </h4>
         <p
-          className="mt-1 text-center mb-4 px-4"
-          style={{ color: "#878a99", fontSize: "15px" }}
+          className="mt-1 text-center mb-4 px-4 color-878a99"
+          style={{  fontSize: "15px" }}
         >
           Simple pricing. No hidden fees. Advanced features for you business.
         </p>
@@ -524,8 +507,7 @@ const Pages_Pricing = () => {
                   <div className="d-flex flex-column gap-1 align-items-center">
                     <h6 className="mb-0 home-sec-2-box-h5">{item.plan}</h6>
                     <p
-                      className="mb-0"
-                      style={{ fontSize: "13px", color: "#878a99" }}
+                      className="fs-13 mb-0 color-878a99"
                     >
                       <span>{item.plan}</span> plans
                     </p>
@@ -538,11 +520,8 @@ const Pages_Pricing = () => {
                       {item.amount}
                     </h2>
                     <p
-                      className="mb-0"
+                      className="mb-0 fs-13 color-878a99"
                       style={{
-                        fontSize: "13px",
-                        color: "#878a99",
-                        fontWeight: "401",
                         paddingTop: "13px",
                       }}
                     >
@@ -561,8 +540,7 @@ const Pages_Pricing = () => {
                     Plan Features:
                   </div>
                   <p
-                    className="d-flex align-items-center gap-1 mb-0"
-                    style={{ fontSize: "13px" }}
+                    className="d-flex align-items-center gap-1 mb-0 fs-13"
                   >
                     Users:{" "}
                     <span className="fw-semibold" style={{ color: "#0ab39c" }}>
@@ -570,8 +548,7 @@ const Pages_Pricing = () => {
                     </span>
                   </p>
                   <p
-                    className="d-flex align-items-center gap-1 mb-0"
-                    style={{ fontSize: "13px" }}
+                    className="d-flex align-items-center gap-1 mb-0 fs-13"
                   >
                     Storage:{" "}
                     <span className="fw-semibold" style={{ color: "#0ab39c" }}>
@@ -579,8 +556,7 @@ const Pages_Pricing = () => {
                     </span>
                   </p>
                   <p
-                    className="d-flex align-items-center gap-1 mb-0"
-                    style={{ fontSize: "13px" }}
+                    className="d-flex align-items-center gap-1 mb-0 fs-13"
                   >
                     Domain:{" "}
                     <span className="fw-semibold" style={{ color: "#0ab39c" }}>
@@ -588,8 +564,7 @@ const Pages_Pricing = () => {
                     </span>
                   </p>
                   <p
-                    className="d-flex align-items-center gap-1 mb-0"
-                    style={{ fontSize: "13px" }}
+                    className="d-flex align-items-center gap-1 mb-0 fs-13"
                   >
                     Support:{" "}
                     <span className="fw-semibold" style={{ color: "#0ab39c" }}>

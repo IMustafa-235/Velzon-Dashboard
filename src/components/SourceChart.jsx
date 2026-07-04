@@ -31,11 +31,11 @@ const ApexChart = () => {
         position: "bottom",
         horizontalAlign: "center",
         fontSize: "14px",
-      
+
         labels: {
           colors: "#8b8c99",
         },
-      
+
         markers: {
           width: 10,
           height: 10,
@@ -43,7 +43,7 @@ const ApexChart = () => {
           strokeWidth: 0,
           strokeColor: "transparent",
         },
-      
+
         itemMargin: {
           horizontal: 14,
           vertical: 8,
@@ -77,7 +77,7 @@ const ApexChart = () => {
 
   return (
     <div
-    className="StoreChart"
+      className="StoreChart"
       style={{
         width: "100%",
         maxWidth: "520px",

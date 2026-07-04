@@ -25,12 +25,7 @@ const DonutChart = () => {
       colors: ["#fff"],
     },
 
-    colors: [
-      "#405189", // Top Blue
-      "#299cdb", // Right Blue
-      "#f7b84b", // Yellow
-      "#0ab39c", // Green
-    ],
+    colors: ["#405189", "#299cdb", "#f7b84b", "#0ab39c"],
 
     plotOptions: {
       pie: {

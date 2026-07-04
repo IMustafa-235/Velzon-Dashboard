@@ -1,7 +1,4 @@
-import {
-  BsUpload,
-  BsSliders,
-} from "react-icons/bs";
+import { BsUpload, BsSliders } from "react-icons/bs";
 import { RiFileZipFill } from "react-icons/ri";
 import { RiFilePdfFill } from "react-icons/ri";
 import { GoVideo } from "react-icons/go";
@@ -70,7 +67,7 @@ export default function DocumentsTable() {
           type="file"
           id="fileUpload"
           hidden
-          onChange={(e) => (e.target.files[0])}
+          onChange={(e) => e.target.files[0]}
         />
         <label
           htmlFor="fileUpload"

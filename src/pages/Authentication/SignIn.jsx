@@ -91,9 +91,8 @@ const SignIn = () => {
               <p className="subtitle">Sign in to continue to Velzon.</p>
 
               <div className="mb-3">
-                <label style={{ fontSize: "13px" }}>Username</label>
-                <input className="sign-form-input"
-                  style={{ fontSize: "13px" }}
+                <label className="fs-13">Username</label>
+                <input className="sign-form-input fs-13"
                   type="text"
                   placeholder="Enter username"
                 />
@@ -101,12 +100,11 @@ const SignIn = () => {
 
               <div className="mb-3">
                 <div className="label-row">
-                  <label style={{ fontSize: "13px" }}>Password</label>
+                  <label className="fs-13">Password</label>
                   <a href="/">Forgot password?</a>
                 </div>
                 <div className="position-relative">
-                  <input className="sign-form-input"
-                    style={{ fontSize: "13px" }}
+                  <input className="sign-form-input fs-13"
                     type={shown ? "text" : "password"}
                     placeholder="Enter password"
                   />
@@ -127,7 +125,7 @@ const SignIn = () => {
 
               <div className="remember">
                 <input type="checkbox" id="remember" />
-                <label htmlFor="remember" style={{ fontSize: "13px" }}>
+                <label htmlFor="remember" className="fs-13">
                   Remember me
                 </label>
               </div>
@@ -136,7 +134,7 @@ const SignIn = () => {
 
               <div className="social-wrapper d-flex align-items-center justify-content-center gap-4">
                 <div className="line"></div>
-                <p className="mb-0 text-black" style={{ fontSize: "13px" }}>
+                <p className="mb-0 text-black fs-13">
                   Sign In with
                 </p>
                 <div className="line"></div>

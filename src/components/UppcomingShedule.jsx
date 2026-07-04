@@ -1,10 +1,10 @@
 import { useEffect, useRef, useState } from "react";
- 
+
 const FLATPICKR_CSS =
   "https://cdnjs.cloudflare.com/ajax/libs/flatpickr/4.6.13/flatpickr.min.css";
 const FLATPICKR_JS =
   "https://cdnjs.cloudflare.com/ajax/libs/flatpickr/4.6.13/flatpickr.min.js";
- 
+
 function loadScript(src) {
   return new Promise((resolve) => {
     if (document.querySelector(`script[src="${src}"]`)) return resolve();
@@ -14,7 +14,7 @@ function loadScript(src) {
     document.head.appendChild(s);
   });
 }
- 
+
 function loadLink(href) {
   if (document.querySelector(`link[href="${href}"]`)) return;
   const l = document.createElement("link");
@@ -22,34 +22,64 @@ function loadLink(href) {
   l.href = href;
   document.head.appendChild(l);
 }
- 
+
 const EVENTS = [
-  { day: "09", title: "Development planning",          sub: "iTest Factory",      time: "9:20 AM"  },
-  { day: "12", title: "Design new UI and check sales",  sub: "Meta4Systems",       time: "11:30 AM" },
-  { day: "25", title: "Weekly catch-up",                sub: "Nesta Technologies", time: "02:00 PM" },
-  { day: "27", title: "James Bangs (Client) Meeting",   sub: "Nesta Technologies", time: "03:45 PM" },
+  {
+    day: "09",
+    title: "Development planning",
+    sub: "iTest Factory",
+    time: "9:20 AM",
+  },
+  {
+    day: "12",
+    title: "Design new UI and check sales",
+    sub: "Meta4Systems",
+    time: "11:30 AM",
+  },
+  {
+    day: "25",
+    title: "Weekly catch-up",
+    sub: "Nesta Technologies",
+    time: "02:00 PM",
+  },
+  {
+    day: "27",
+    title: "James Bangs (Client) Meeting",
+    sub: "Nesta Technologies",
+    time: "03:45 PM",
+  },
 ];
- 
+
 const MONTHS = [
-  "January","February","March","April","May","June",
-  "July","August","September","October","November","December",
+  "January",
+  "February",
+  "March",
+  "April",
+  "May",
+  "June",
+  "July",
+  "August",
+  "September",
+  "October",
+  "November",
+  "December",
 ];
- 
+
 // Year range: 2020 to 2035
 const YEARS = Array.from({ length: 16 }, (_, i) => 2020 + i);
- 
+
 export default function UpcomingSchedules() {
-  const calRef         = useRef(null);
-  const fpRef          = useRef(null);
+  const calRef = useRef(null);
+  const fpRef = useRef(null);
   const [currentMonth, setCurrentMonth] = useState(5);
-  const [currentYear,  setCurrentYear]  = useState(2026);
-  const [fpLoaded,     setFpLoaded]     = useState(false);
- 
+  const [currentYear, setCurrentYear] = useState(2026);
+  const [fpLoaded, setFpLoaded] = useState(false);
+
   useEffect(() => {
     loadLink(FLATPICKR_CSS);
     loadScript(FLATPICKR_JS).then(() => setFpLoaded(true));
   }, []);
- 
+
   useEffect(() => {
     if (!fpLoaded || !calRef.current) return;
     const fp = window.flatpickr(calRef.current, {
@@ -67,7 +97,7 @@ export default function UpcomingSchedules() {
     fpRef.current = fp;
     return () => fp.destroy();
   }, [fpLoaded]);
- 
+
   // Month change handler
   const handleMonthChange = (e) => {
     const m = parseInt(e.target.value);
@@ -77,7 +107,7 @@ export default function UpcomingSchedules() {
       fpRef.current.changeMonth(diff, false);
     }
   };
- 
+
   // Year change handler
   const handleYearChange = (e) => {
     const y = parseInt(e.target.value);
@@ -87,10 +117,10 @@ export default function UpcomingSchedules() {
       fpRef.current.changeYear(y);
     }
   };
- 
+
   return (
-<>
-<style>{`
+    <>
+      <style>{`
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
 
 .usc-wrap{
@@ -277,54 +307,71 @@ export default function UpcomingSchedules() {
   font-weight:400!important;
 }
 `}</style>
- 
+
       <div className="usc-wrap shadow-sm">
         {/* header */}
-<div className="usc-header d-flex align-items-center justify-content-between px-3 py-3 flex-wrap">
-<p className="usc-header-title">Upcoming Schedules</p>
-<div className="usc-header-right">
+        <div className="usc-header d-flex align-items-center justify-content-between px-3 py-3 flex-wrap">
+          <p className="usc-header-title">Upcoming Schedules</p>
+          <div className="usc-header-right">
             {/* Month dropdown */}
-<select className="usc-month-select" value={currentMonth} onChange={handleMonthChange}>
+            <select
+              className="usc-month-select"
+              value={currentMonth}
+              onChange={handleMonthChange}
+            >
               {MONTHS.map((name, i) => (
-<option key={i} value={i}>{name}</option>
+                <option key={i} value={i}>
+                  {name}
+                </option>
               ))}
-</select>
+            </select>
             {/* Year dropdown */}
-<select className="usc-year-select" value={currentYear} onChange={handleYearChange}>
+            <select
+              className="usc-year-select"
+              value={currentYear}
+              onChange={handleYearChange}
+            >
               {YEARS.map((y) => (
-<option key={y} value={y}>{y}</option>
+                <option key={y} value={y}>
+                  {y}
+                </option>
               ))}
-</select>
-</div>
-</div>
- 
-        {/* calendar */}
-<div className="usc-cal-wrap">
-<input ref={calRef} type="text" style={{ display: "none" }} readOnly />
-</div>
- {/* events */}
-<div className="usc-events-wrap">
-  <p className="usc-events-label mb-0">EVENTS:</p>
+            </select>
+          </div>
+        </div>
+        <div className="usc-cal-wrap">
+          <input
+            ref={calRef}
+            type="text"
+            style={{ display: "none" }}
+            readOnly
+          />
+        </div>
+        <div className="usc-events-wrap">
+          <p className="usc-events-label mb-0">EVENTS:</p>
 
-  {EVENTS.map((event, index) => (
-    <div key={index} className="usc-event-row">
-      <div className="usc-event-date d-flex align-items-center justify-content-center">
-        <span>{event.day}</span>
-      </div>
+          {EVENTS.map((event, index) => (
+            <div key={index} className="usc-event-row">
+              <div className="usc-event-date d-flex align-items-center justify-content-center">
+                <span>{event.day}</span>
+              </div>
 
-      <div className="usc-event-content">
-        <h6>{event.title}</h6>
-        <p>{event.sub}</p>
-      </div>
+              <div className="usc-event-content">
+                <h6>{event.title}</h6>
+                <p>{event.sub}</p>
+              </div>
 
-      <div className="usc-event-time">
-        {event.time}
+              <div className="usc-event-time">{event.time}</div>
+            </div>
+          ))}
+        </div>
+        <p
+          className="text-center text-decoration-underline fs-13"
+          style={{ color: "#878a99" }}
+        >
+          View all Events
+        </p>
       </div>
-    </div>
-  ))}
-</div>
-<p className="text-center text-decoration-underline" style={{color:"#878a99", fontSize:"13px"}}>View all Events</p>
-</div>
-</>
+    </>
   );
 }

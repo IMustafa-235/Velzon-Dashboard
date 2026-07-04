@@ -179,7 +179,7 @@ const Nft_Creators = () => {
                 Yesterday <MdOutlineKeyboardArrowDown />
               </button>
             </div>
-          </div>
+          </div>9
         </div>
         <div className="d-flex gap-4 flex-wrap px-4">
           {data_no_1.map((item) => {
@@ -194,8 +194,7 @@ const Nft_Creators = () => {
                   <div className="d-flex flex-column gap-1 justify-content-center">
                     <Link to="/pages-profile" className="text-decoration-none"><h6 className="mb-0 home-sec-2-box-h5">{item.name}</h6></Link>
                     <div
-                      className="d-flex align-items-center gap-1"
-                      style={{ color: "#878a99", fontSize: "13px" }}
+                      className="d-flex align-items-center gap-1 fs-13 color-878a99"
                     >
                       <FaEthereum color="#405189" />
                       <p className="mb-0">{item.eth}</p>
@@ -244,21 +243,21 @@ const Nft_Creators = () => {
                     </div>
                     <Link to="/pages-profile" className="text-decoration-none"><h6 className="my-2 home-sec-2-box-h5">{item.name}</h6></Link>
                     <p
-                      className="mb-0"
-                      style={{ fontSize: "13px", color: "#878aa6" }}
+                      className="fs-13 mb-0"
+                      style={{ color: "#878aa6" }}
                     >
                       {item.products}
                     </p>
                     <p
-                      className="my-2 text-center px-3"
-                      style={{ fontSize: "13px", color: "#878aa6" }}
+                      className="fs-13 my-2 text-center px-3"
+                      style={{ color: "#878aa6" }}
                     >
                       You can make an NFT of a digital painting, a text, a piece
                       of music, a video.
                     </p>
                     <button
-                      className="w-100 py-2 border-0 rounded-1 fkpajf"
-                      style={{ marginTop: "10px", fontSize: "13px" }}
+                      className="w-100 py-2 border-0 rounded-1 fkpajf fs-13"
+                      style={{ marginTop: "10px", }}
                     >
                       {item.btn}
                     </button>
@@ -269,15 +268,15 @@ const Nft_Creators = () => {
           </div>
         </div>
         <div className="d-flex align-items-center justify-content-between gap-3 flex-column flex-lg-row pb-4 px-4">
-                <p className="mb-0" style={{fontSize:"13.5px", color:"#878a99"}}>Showing <span className="fw-semibold">1</span> to <span className="fw-semibold">8</span> of <span className="fw-semibold">12</span> entries</p>
+                <p className="mb-0 color-878a99" style={{fontSize:"13.5px",}}>Showing <span className="fw-semibold">1</span> to <span className="fw-semibold">8</span> of <span className="fw-semibold">12</span> entries</p>
                 <div className="d-flex gap-2">
-                    <button className="rounded-1 py-1 px-2 takreeban-bg location-heading-parent" style={{color:"#8b919f", fontSize:"13px"}}>Previous</button>
-                    <button className="rounded-1 py-1 px-2 takreeban-bg location-heading-parent home-sec-2-box-h5" style={{fontSize:"13px"}}>1</button>
-                    <button className="rounded-1 py-1 px-2 takreeban-bg location-heading-parent home-sec-2-box-h5" style={{fontSize:"13px"}}>2</button>
-                    <button className="rounded-1 py-1 px-2 takreeban-bg location-heading-parent home-sec-2-box-h5" style={{fontSize:"13px"}}>3</button>
-                    <button className="rounded-1 py-1 px-2 takreeban-bg location-heading-parent home-sec-2-box-h5" style={{fontSize:"13px"}}>4</button>
-                    <button className="rounded-1 py-1 px-2 takreeban-bg location-heading-parent home-sec-2-box-h5" style={{fontSize:"13px"}}>5</button>
-                    <button className="rounded-1 py-1 px-2 takreeban-bg location-heading-parent" style={{color:"#8b919f", fontSize:"13px"}}>Next</button>
+                    <button className="rounded-1 py-1 px-2 takreeban-bg location-heading-parent" style={{color:"#8b919f", }}>Previous</button>
+                    <button className="rounded-1 py-1 px-2 takreeban-bg location-heading-parent home-sec-2-box-h5 fs-13">1</button>
+                    <button className="rounded-1 py-1 px-2 takreeban-bg location-heading-parent home-sec-2-box-h5 fs-13">2</button>
+                    <button className="rounded-1 py-1 px-2 takreeban-bg location-heading-parent home-sec-2-box-h5 fs-13">3</button>
+                    <button className="rounded-1 py-1 px-2 takreeban-bg location-heading-parent home-sec-2-box-h5 fs-13">4</button>
+                    <button className="rounded-1 py-1 px-2 takreeban-bg location-heading-parent home-sec-2-box-h5 fs-13">5</button>
+                    <button className="rounded-1 py-1 px-2 takreeban-bg location-heading-parent fs-13" style={{color:"#8b919f", }}>Next</button>
                 </div>
             </div>
       </div>

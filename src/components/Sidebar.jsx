@@ -113,41 +113,44 @@ const Sidebar = () => {
             MENU
           </p>
           {sidebarData.map((item, index) => (
-  <div className="ps-1 mt-3 pe-4" key={index}>
-    <NavLink
-      to={item.url}
-      onClick={() => setSidebar((prev) => !prev)}
-      className={({ isActive }) =>
-        `d-flex justify-content-between align-items-center text-decoration-none px-2 py-2 rounded ${
-          isActive
-            ? sidebarBgChange === "sidebar-light"
-              ? "text-dark"
-              : "text-white"
-            : sidebarBgChange === "sidebar-light"
-            ? "sidebar-text-colors_light"
-            : "text-color"
-        }`
-      }
-    >
-      <div className="d-flex align-items-center gap-2" style={{fontSize:"14px"}}>
-        <span>{item.icon}</span>
-        <span>{item.title}</span>
-      </div>
+            <div className="ps-1 mt-3 pe-4" key={index}>
+              <NavLink
+                to={item.url}
+                onClick={() => setSidebar((prev) => !prev)}
+                className={({ isActive }) =>
+                  `d-flex justify-content-between align-items-center text-decoration-none px-2 py-2 rounded ${
+                    isActive
+                      ? sidebarBgChange === "sidebar-light"
+                        ? "text-dark"
+                        : "text-white"
+                      : sidebarBgChange === "sidebar-light"
+                      ? "sidebar-text-colors_light"
+                      : "text-color"
+                  }`
+                }
+              >
+                <div
+                  className="d-flex align-items-center gap-2"
+                  style={{ fontSize: "14px" }}
+                >
+                  <span>{item.icon}</span>
+                  <span>{item.title}</span>
+                </div>
 
-      {item.badge && (
-        <div
-          className="text-white px-1 rounded-1 fw-semibold"
-          style={{
-            backgroundColor: "#0ab39c",
-            fontSize: "11px",
-          }}
-        >
-          {item.badge}
-        </div>
-      )}
-    </NavLink>
-  </div>
-))}
+                {item.badge && (
+                  <div
+                    className="text-white px-1 rounded-1 fw-semibold"
+                    style={{
+                      backgroundColor: "#0ab39c",
+                      fontSize: "11px",
+                    }}
+                  >
+                    {item.badge}
+                  </div>
+                )}
+              </NavLink>
+            </div>
+          ))}
         </ul>
       </div>
     </div>

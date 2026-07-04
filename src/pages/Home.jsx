@@ -366,8 +366,8 @@ const Home = () => {
           <div className="d-flex align-items-center gap-3 flex-wrap">
             <div className="position-relative shadow-sm home-first-sec-second-part d-flex algin-items-center rounded-2">
               <p
-                className="mb-0 calendar-text"
-                style={{ fontSize: "13px", cursor: "pointer" }}
+                className="mb-0 calendar-text fs-13"
+                style={{ cursor: "pointer" }}
                 onClick={(e) => {
                   e.stopPropagation();
                   setCalendar((prev) => !prev);
@@ -467,7 +467,7 @@ const Home = () => {
           <div className="mt-4 d-flex align-items-center gap-4 flex-column flex-lg-row">
             <div className="chart-parent rounded-2 shadow-sm">
               <div className="d-flex align-items-center justify-content-between p-3">
-                <h6 className="mb-0 revenue-text">Revenue</h6>
+                <h6 className="mb-0 home-sec-2-box-h5">Revenue</h6>
                 <div className="d-flex gap-1">
                   <p className="chart-top-boxes">ALL</p>
                   <p className="chart-top-boxes">1M</p>
@@ -489,7 +489,7 @@ const Home = () => {
                       <p
                         className="mb-0 chart-fkafma"
                         style={{
-                          color: item.number === "18.92%" ? "#0ab39c" : "",
+                          color: item.number === "18.92%" ? "#0ab39c" : "", fontWeight:"401"
                         }}
                       >
                         {item.number.startsWith("$") && "$"}
@@ -662,8 +662,8 @@ const Home = () => {
                             {item.name}
                           </p>
                           <p
-                            className="mb-0"
-                            style={{ color: "#8e929f", fontSize: "13px" }}
+                            className="mb-0 fs-13"
+                            style={{ color: "#8e929f",}}
                           >
                             {item.date}
                           </p>
@@ -789,8 +789,8 @@ const Home = () => {
                     setReportBoxNo2(false);
                     setReportBox((e) => !e);
                   }}
-                  className="mb-0"
-                  style={{ fontSize: "13px", cursor: "pointer" }}
+                  className="mb-0 fs-13"
+                  style={{ cursor: "pointer" }}
                 >
                   <span style={{ color: "#878c99" }}>
                     Report <IoIosArrowDown size={12} />
@@ -844,8 +844,8 @@ const Home = () => {
                             {item.name}
                           </p>
                           <p
-                            className="mb-0"
-                            style={{ color: "#8e929f", fontSize: "13px" }}
+                            className="mb-0 fs-13"
+                            style={{ color: "#8e929f",}}
                           >
                             {item.date}
                           </p>
@@ -954,8 +954,8 @@ const Home = () => {
                     setReportBox(false);
                     setReportBoxNo2((e) => !e);
                   }}
-                  className="mb-0 pt-1"
-                  style={{ fontSize: "13px", cursor: "pointer" }}
+                  className="mb-0 pt-1 fs-13"
+                  style={{ cursor: "pointer" }}
                 >
                   <span style={{ color: "#878c99" }}>
                     Report <IoIosArrowDown size={12} />

@@ -301,11 +301,11 @@ const Pages_Profile_Accordian = () => {
               }}
             >
               <em>
-              " This is an awesome admin dashboard template. It is extremely
-              well structured and uses state of the art components (e.g. one of
-              the only templates using boostrap 5.1.3 so far). / integrated it
-              into a Rails 6 project. Needs manual integration work of course
-              but the template structure made it easy.
+                " This is an awesome admin dashboard template. It is extremely
+                well structured and uses state of the art components (e.g. one
+                of the only templates using boostrap 5.1.3 so far). / integrated
+                it into a Rails 6 project. Needs manual integration work of
+                course but the template structure made it easy.
               </em>
             </Typography>
           </AccordionDetails>

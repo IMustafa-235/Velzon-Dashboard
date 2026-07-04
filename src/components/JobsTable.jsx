@@ -266,8 +266,8 @@ export default function RecommendedJobsTable() {
           px: 3,
           py: 1.8,
           display: "flex",
-          flexWrap:"wrap",
-          gap:'10px',
+          flexWrap: "wrap",
+          gap: "10px",
           justifyContent: "space-between",
           alignItems: "center",
         }}
@@ -282,7 +282,7 @@ export default function RecommendedJobsTable() {
           Showing 1 to 6 of 14 results
         </Typography>
 
-        <Box sx={{display:"flex", gap:"10px"}}>
+        <Box sx={{ display: "flex", gap: "10px" }}>
           <Button sx={pageBtn}>Previous</Button>
 
           <Button
@@ -313,7 +313,7 @@ const cellStyle = {
   color: "var(--primary-495057)",
   fontWeight: 400,
   whiteSpace: "nowrap",
-      fontFamily: "'Poppins', sans-serif",
+  fontFamily: "'Poppins', sans-serif",
   border: "1px solid var(--primary-e9ebec)",
   height: "50px",
   padding: "14px 16px",

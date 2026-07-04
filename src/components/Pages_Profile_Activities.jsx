@@ -33,9 +33,8 @@ const Pages_Profile_Activities = () => {
                 <div className="flex-grow-1">
                   <div className="d-flex align-items-center gap-2">
                     <Typography
-                      className="home-sec-2-box-h5"
+                      className="home-sec-2-box-h5 fs-13"
                       sx={{
-                        fontSize: "13px",
                         fontWeight: 500,
                       }}
                     >
@@ -86,8 +85,8 @@ const Pages_Profile_Activities = () => {
                   style={{ width: "27px", height: "27px" }}
                 >
                   <div
-                    className="rounded-circle py-2 bg-f3f6f9 d-flex align-items-center justify-content-center fkpajf"
-                    style={{ width: "27px", height: "27px", fontSize: "13px" }}
+                    className="rounded-circle py-2 bg-f3f6f9 fs-13 d-flex align-items-center justify-content-center fkpajf"
+                    style={{ width: "27px", height: "27px",}}
                   >
                     N
                   </div>
@@ -96,9 +95,8 @@ const Pages_Profile_Activities = () => {
                 <div className="flex-grow-1">
                   <div className="d-flex align-items-center gap-2">
                     <Typography
-                      className="home-sec-2-box-h5"
+                      className="home-sec-2-box-h5 fs-13"
                       sx={{
-                        fontSize: "13px",
                         fontWeight: 500,
                       }}
                     >
@@ -150,9 +148,8 @@ const Pages_Profile_Activities = () => {
                 alt=""
               />
               <div
-                className="rounded-circle px-2 d-flex justify-content-center align-items-center text-white"
+                className="fs-13 rounded-circle px-2 d-flex justify-content-center align-items-center text-white"
                 style={{
-                  fontSize: "13px",
                   background: "#405189",
                   marginLeft: "-10px",
                   border: "2px solid white",
@@ -183,9 +180,8 @@ const Pages_Profile_Activities = () => {
                 <div className="flex-grow-1">
                   <div className="d-flex align-items-center gap-2">
                     <Typography
-                      className="home-sec-2-box-h5"
+                      className="fs-13 home-sec-2-box-h5"
                       sx={{
-                        fontSize: "13px",
                         fontWeight: 500,
                       }}
                     >
@@ -240,9 +236,8 @@ const Pages_Profile_Activities = () => {
                 <div className="flex-grow-1">
                   <div className="d-flex align-items-center gap-2">
                     <Typography
-                      className="home-sec-2-box-h5"
+                      className="home-sec-2-box-h5 fs-13"
                       sx={{
-                        fontSize: "13px",
                         fontWeight: 500,
                       }}
                     >
@@ -288,9 +283,8 @@ const Pages_Profile_Activities = () => {
                 <div className="flex-grow-1">
                   <div className="d-flex align-items-center gap-2">
                     <Typography
-                      className="home-sec-2-box-h5"
+                      className="home-sec-2-box-h5 fs-13"
                       sx={{
-                        fontSize: "13px",
                         fontWeight: 500,
                       }}
                     >
@@ -340,9 +334,8 @@ const Pages_Profile_Activities = () => {
                 <div className="flex-grow-1">
                   <div className="d-flex align-items-center gap-2">
                     <Typography
-                      className="home-sec-2-box-h5"
+                      className="fs-13 home-sec-2-box-h5"
                       sx={{
-                        fontSize: "13px",
                         fontWeight: 500,
                       }}
                     >
@@ -389,9 +382,8 @@ const Pages_Profile_Activities = () => {
                 <div className="flex-grow-1">
                   <div className="d-flex align-items-center gap-2">
                     <Typography
-                      className="home-sec-2-box-h5"
+                      className="fs-13 home-sec-2-box-h5"
                       sx={{
-                        fontSize: "13px",
                         fontWeight: 500,
                       }}
                     >
@@ -438,9 +430,8 @@ const Pages_Profile_Activities = () => {
                 <div className="flex-grow-1">
                   <div className="d-flex align-items-center gap-2">
                     <Typography
-                      className="home-sec-2-box-h5"
+                      className="fs-13 home-sec-2-box-h5"
                       sx={{
-                        fontSize: "13px",
                         fontWeight: 500,
                       }}
                     >

@@ -348,7 +348,7 @@
     min-width:auto;
     font-size:13px;
   }
-  .aiurkafjaai, .aoitvnjajf, .auircmzuar, .crm-pages-s2-boxes, .fja, .ajfmvaairmf{
+  .aiurkafjaai, .aoitvnjajf, .auircmzuar, .crm-pages-s2-boxes, .fja, .ajfmvaairmf, .uiat81jr{
     width: 100%;
   }
  
@@ -494,7 +494,15 @@
   }
 }
 @media(max-width:1400px){
-  .uiotakjv{
+  .uiotakjv, .nvjayujgk258{
     width: 100%;
+  }
+  .njvahfua8fja{
+    flex-direction: column-reverse;
+  }
+}
+@media(min-width:768px) and (max-width:847px){
+  .i0-ravjk{
+    justify-content: center !important;
   }
 }

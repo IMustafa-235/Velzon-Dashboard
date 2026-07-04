@@ -256,8 +256,7 @@ const Analytics = () => {
                   </span>
                 </p>
                 <p
-                  className="mb-0 text-decoration-underline fw-semibold"
-                  style={{ fontSize: "13px" }}
+                  className="mb-0 text-decoration-underline fw-semibold fs-13"
                 >
                   Upgrade
                 </p>
@@ -287,9 +286,8 @@ const Analytics = () => {
                   >
                     <div className="d-flex justify-content-between">
                       <p
-                        className="mb-0"
+                        className="color-878a99 mb-0"
                         style={{
-                          color: "#878a99",
                           fontSize: "14px",
                           fontWeight: "500",
                         }}
@@ -353,15 +351,13 @@ const Analytics = () => {
                         {item.kamarya} {item.percents}
                       </span>
                       <span
-                        className="ms-1"
-                        style={{ fontSize: "13px", color: "#878a99" }}
+                        className="fs-13 ms-1 color-878a99"
                       >
                         vs. precious
                       </span>
                     </p>
                     <p
-                      className="mb-0"
-                      style={{ fontSize: "13px", color: "#878a99" }}
+                      className="fs-13 mb-0 color-878a99"
                     >
                       month
                     </p>
@@ -446,13 +442,12 @@ const Analytics = () => {
                   <div key={item.id} className="analytic-chart-second-div-item">
                     <div className="d-flex align-items-center gap-2">
                       <p className="mb-0 chart-fkafma">{item.number}</p>
-                      <span style={{ color: "#0ab39c", fontSize: "13px" }}>
+                      <span style={{ color: "#0ab39c", }} className="fs-13">
                         {item.percents}
                       </span>
                     </div>
                     <p
-                      className="mb-0 chart-pfka text-center"
-                      style={{ fontSize: "13px" }}
+                      className="mb-0 chart-pfka text-center fs-13"
                     >
                       {item.name}
                     </p>
@@ -472,7 +467,7 @@ const Analytics = () => {
                   }}
                 >
                   <span className="fw-semibold">SORT BY: </span>{" "}
-                  <span style={{ color: "#878a99" }}>
+                  <span className="color-878a99">
                     Current Week <MdKeyboardArrowDown />
                   </span>
                 </p>
@@ -528,9 +523,8 @@ const Analytics = () => {
                 style={{ width: "150px" }}
               >
                 <p
-                  className="mb-0 text-truncate"
+                  className="color-878a99 mb-0 text-truncate"
                   style={{
-                    color: "#878a99",
                     fontSize: "14px",
                     fontWeight: "450",
                   }}
@@ -550,20 +544,17 @@ const Analytics = () => {
                     <IoArrowUpOutline size={10} /> 15.72 %
                   </p>
                   <p
-                    className="mb-0"
-                    style={{ fontSize: "13px", color: "#878a99" }}
+                    className="mb-0 fs-13 color-878a99"
                   >
                     vs
                   </p>
                   <p
-                    className="mb-0"
-                    style={{ fontSize: "13px", color: "#878a99" }}
+                    className="mb-0 fs-13 color-878a99"
                   >
                     precious
                   </p>
                   <p
-                    className="mb-0"
-                    style={{ fontSize: "13px", color: "#878a99" }}
+                    className="mb-0 fs-13 color-878a99"
                   >
                     month
                   </p>
@@ -632,13 +623,13 @@ const Analytics = () => {
                         style={{ backgroundColor: item.gol_daira }}
                       ></div>
                       <p
-                        className="mb-0"
-                        style={{ color: "#878a99", fontSize: "14px" }}
+                        className="color-878a99 mb-0"
+                        style={{ fontSize: "14px" }}
                       >
                         {item.link}
                       </p>
                     </div>
-                    <div className="fakfa" style={{ fontSize: "13px" }}>
+                    <div className="fakfa fs-13">
                       {item.percentage}
                     </div>
                   </div>
@@ -646,8 +637,8 @@ const Analytics = () => {
               })}
             </div>
             <p
-              className="mb-0 mt-3 text-center text-decoration-underline"
-              style={{ color: "#878ca6", fontSize: "13px" }}
+              className="mb-0 mt-3 text-center fs-13 text-decoration-underline"
+              style={{ color: "#878ca6", }}
             >
               Show All
             </p>
@@ -671,20 +662,20 @@ const Analytics = () => {
                   return (
                     <tr key={item.id}>
                       <td
-                        className="kfa"
-                        style={{ fontSize: "13px", padding: "12px" }}
+                        className="kfa fs-13"
+                        style={{ padding: "12px" }}
                       >
                         {item.link}
                       </td>
                       <td
-                        className="ps-3 kfa"
-                        style={{ padding: "12px", fontSize: "13px" }}
+                        className="ps-3 kfa fs-13"
+                        style={{ padding: "12px",}}
                       >
                         {item.activated}
                       </td>
                       <td
-                        className="kfa"
-                        style={{ fontSize: "13px", padding: "12px" }}
+                        className="kfa fs-13"
+                        style={{ padding: "12px" }}
                       >
                         {item.user}
                       </td>
