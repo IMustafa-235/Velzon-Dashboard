@@ -593,7 +593,7 @@ const Nft = () => {
                   </p>
                   <div className="d-flex gap-4 justify-content-center">
                     <div className="w-50">
-                    <Link to="/nft-item-details">
+                    <Link to="/nft-item-details" className="text-decoration-none">
                     <button
                       className="py-2 w-100 rounded-1 border-0 d-flex aling-items-center justify-content-center text-white"
                       style={{ backgroundColor: "#405189", fontSize: "12px" }}
