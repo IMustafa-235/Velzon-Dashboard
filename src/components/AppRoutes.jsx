@@ -20,6 +20,8 @@ import Nft_Creators from "../pages/Nft_Creators";
 import Pages_Profile from "../pages/Pages_Profile";
 import Pages_Profile_Settings from "../pages/Pages_Profile_Settings";
 import Crypto from "../pages/Crypto";
+import Crypto_Buy_Sell from "../pages/Crypto_Buy_Sell";
+import Pages_Search_Results from "../pages/Pages_Search_Results";
 
 const AppRoutes = () => {
   return (
@@ -43,6 +45,8 @@ const AppRoutes = () => {
             <Route path="/pages-profile" element={<Pages_Profile />} />
             <Route path="/pages-profile-settings" element={<Pages_Profile_Settings />} />
             <Route path="/crypto" element={<Crypto />} />
+            <Route path="/crypto-buy-sell" element={<Crypto_Buy_Sell />} />
+            <Route path="/pages-search-results" element={<Pages_Search_Results />} />
           </Route>
           <Route path="/signin" element={<SignIn />} />
           <Route path="/signup" element={<SignUp />} />

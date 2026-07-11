@@ -12,12 +12,12 @@ import ae_svg from "./../assets/ae.svg";
 import { CiGrid41 } from "react-icons/ci";
 import { IoBagOutline } from "react-icons/io5";
 import { IoMoonOutline } from "react-icons/io5";
-import { FaRegBell } from "react-icons/fa";
+import { FaRegBell, FaRegLifeRing } from "react-icons/fa";
 import avater_1 from "./../assets/avatar-1.jpg";
 import { FaArrowRightLong } from "react-icons/fa6";
 import { Sidebar_Context } from "../context/Sidebar_Context";
 import { lgToggleSidebar_Context } from "../context/LgToggleSidebar_Context";
-import { MdKeyboardArrowRight } from "react-icons/md";
+import { MdKeyboardArrowRight, MdOutlineBubbleChart } from "react-icons/md";
 import github_png from "./../assets/github.png";
 import bitbucket_png from "./../assets/bitbucket.png";
 import dribble_png from "./../assets/dribbble.png";
@@ -30,13 +30,14 @@ import cart_img_3 from "./../assets/img-3.png";
 import cart_img_4 from "./../assets/img-6.png";
 import cart_img_5 from "./../assets/img-5.png";
 import { TiWeatherSunny } from "react-icons/ti";
-import { FiSettings } from "react-icons/fi";
+import { FiArrowRight, FiSettings } from "react-icons/fi";
 import { BsClock } from "react-icons/bs";
 import { TiArrowRight } from "react-icons/ti";
 import n_m_1 from "./../assets/sfaf.png";
 import n_m_2 from "./../assets/n_m_2.png";
 import n_m_3 from "./../assets/n_m_3.png";
 import n_m_4 from "./../assets/n_m_4.png";
+import chasmewali from "./../assets/chashme_wali_larki.jpg";
 import { LuBellRing } from "react-icons/lu";
 import { IoPersonCircle } from "react-icons/io5";
 import { LuMessageSquareText } from "react-icons/lu";
@@ -47,18 +48,61 @@ import { IoMdLock } from "react-icons/io";
 import { MdOutlineLogout } from "react-icons/md";
 import { Link } from "react-router-dom";
 import { MdFullscreen, MdFullscreenExit } from "react-icons/md";
+import { RiUserSettingsLine } from "react-icons/ri";
 
 const Navbar = ({
   toggleFullScreen,
   toggleTheme,
   themeSwitch,
   isFullscreen,
-  setIsFullscreen,
 }) => {
   const { setSidebar } = useContext(Sidebar_Context);
   const { lgToggleSidebar, setLgToggleSidebar } = useContext(
     lgToggleSidebar_Context
   );
+  const pages_data = [
+    {
+      id: 1,
+      icon: <FaRegLifeRing size={19} color="#878a99" />,
+      name: "Help Center",
+      type: "page"
+    },
+    {
+      id: 3,
+      icon: <MdOutlineBubbleChart size={19} color="#878a99" />,
+      name: "Analytics Dashboard",
+      type: "page"
+    },
+    {
+      id: 2,
+      icon: <RiUserSettingsLine size={19} color="#878a99" />,
+      name: "My account settings",
+      type: "page"
+    },
+  ];
+  const member_data = [
+    {
+      id:1,
+      img: n_m_2,
+      name: "Angela Bernier",
+      role: "Manager",
+      type: "member"
+    },
+    {
+      id:2,
+      img: n_m_1,
+      name: "David Grasso",
+      role: "Web Designer",
+      type: "member"
+    },
+    {
+      id:3,
+      img: chasmewali,
+      name: "Mike Bunch",
+      role: "React Developer",
+      type: "member"
+    },
+  ]
   const [flagBox, setFlagBox] = useState(false);
   const [appBox, setAppBox] = useState(false);
   const [navCart, setNavCart] = useState(false);
@@ -68,9 +112,12 @@ const Navbar = ({
   const [notificationAlertBtn, setNotificationAlertBtn] = useState(false);
   const [navSearch, setNavSearch] = useState(false);
   const [profileBox, setProfileBox] = useState(false);
+  const [searchValue, setSearchValue] = useState("");
+  const [filteredData, setFilteredData] = useState([]);
   const [selectedLanguage, setSelectedLanguage] = useState(() => {
     return localStorage.getItem("language") || us_svg;
   });
+  const [navSearchBox, setNavSearchBox] = useState(false)
 
   useEffect(() => {
     const handleClickOutside = () => {
@@ -79,6 +126,7 @@ const Navbar = ({
       setNavCart(false);
       setNavNotification(false);
       setProfileBox(false);
+      setNavSearchBox(false)
     };
     window.addEventListener("click", handleClickOutside);
   }, []);
@@ -285,10 +333,25 @@ const Navbar = ({
     },
   ];
 
+  const search_func = (e) => {
+    const value = e.target.value;
+    setSearchValue(value);
+    if(value.trim()){
+      setNavSearchBox(true)
+    } else{
+      setNavSearchBox(false)
+    }
+    const all_data = [...pages_data, ...member_data]
+    const filtered = all_data.filter((item) => {
+      return item.name.toLowerCase().includes(value.toLowerCase());
+    });
+    setFilteredData(filtered);
+  };
+
   return (
     <div className="navbar-honor">
       <nav
-        className="d-lg-block sticky-top w-100 z-3 d-none lg-nav border-e9ebec"
+        className="d-lg-block sticky-top w-100 z-3 d-none lg-nav"
         style={{ top: "10px" }}
       >
         <div className="d-flex justify-content-between align-items-center flex-column flex-lg-row">
@@ -307,8 +370,10 @@ const Navbar = ({
               <IoMdSearch size={18} className="nav-icons" />
               <input
                 type="text"
-                className="nav-input py-2 ps-2 pe-3 rounded-1"
+                className="nav-input py-2 ps-2 pe-3 rounded-1 color-878a99"
                 placeholder="Search..."
+                value={searchValue}
+                onChange={search_func}
               />
             </div>
           </div>
@@ -881,6 +946,73 @@ const Navbar = ({
                 );
               })}
             </div>
+          </div>
+        </div>
+        <div
+          className={`nav_search_box shadow-sm rounded-1 position-absolute takreeban-bg ${
+            searchValue && navSearchBox ? "d-block" : "d-none"
+          }`}
+        >
+          <div className="jfajf9q0j products_scrollbar p-3">
+          <p className="font-weight-401 mb-0 fs-13 color-878a99">
+            RECENT SEARCHES
+          </p>
+          <div className="d-flex gap-2 mt-2 mb-3">
+            <button
+              className="rounded-4 d-flex align-items-center gap-1 px-2 py-1 border-0 aoifjavoa"
+              style={{ color: "#4783f2", fontSize: "12px" }}
+            >
+              how to setup
+              <IoMdSearch />
+            </button>
+            <button
+              className="rounded-4 d-flex align-items-center gap-1 px-2 py-1 border-0 aoifjavoa"
+              style={{ color: "#4783f2", fontSize: "12px" }}
+            >
+              buttons
+              <IoMdSearch />
+            </button>
+          </div>
+          <p className="mb-2 font-weight-401 fs-13 color-878a99">PAGES</p>
+          <div className="d-flex flex-column">
+            {filteredData.length > 0 ? (
+              filteredData.filter((item)=>item.type==="page").map((item) => (
+                <div
+                  key={item.id}
+                  className="py-2 d-flex gap-2 align-items-center"
+                >
+                  {item.icon}
+                  <p className="mb-0 fs-13">{item.name}</p>
+                </div>
+              ))
+            ) : (
+              <p className="mb-0 fs-13"></p>
+            )}
+          </div>
+          <p className="mb-2 mt-3 font-weight-401 fs-13 color-878a99">MEMBERS</p>
+          <div className="d-flex flex-column">
+            {filteredData.length > 0 ? (
+              filteredData.filter((item)=>item.type==="member").map((item) => (
+                <div
+                  key={item.id}
+                  className="py-2 d-flex gap-2 align-items-center"
+                >
+                  <img src={item.img} width={32} className="rounded-circle" alt="" />
+                  <div className="d-flex flex-column justify-content-center">
+                  <p className="mb-0 fs-13 home-sec-2-box-h5 font-weight-401">{item.name}</p>
+                  <p className="mb-0 " style={{fontSize:"11px", color:"#9396a4"}}>{item.role}</p>
+                  </div>
+                </div>
+              ))
+            ) : (
+              <p className="mb-0 fs-13"></p>
+            )}
+          </div>
+          </div>
+          <div className="d-flex justify-content-center py-2">
+            <Link to="/pages-search-results">
+          <button className="rounded-1 text-white border-0  fs-13 px-2 py-1" style={{background:"#405189"}}>View All Results <FiArrowRight /></button>
+          </Link>
           </div>
         </div>
       </nav>

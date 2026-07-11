@@ -290,111 +290,119 @@ const HorizontalNavbar = ({ toggleFullScreen, toggleTheme, themeSwitch }) => {
         style={{ top: "10px" }}
       >
         <div className="d-flex  flex-column">
-       <div className=" horizontal-nav-border-bottom">
-       <div
-            className="d-flex container
+          <div className=" horizontal-nav-border-bottom">
+            <div
+              className="d-flex container
              justify-content-between align-items-center flex-column flex-lg-row py-2"
-          >
-            <div className="d-flex  align-items-center gap-5 nav-first-child px-4">
-              <div className={`${themeSwitch? "d-none" : "d-block"}`}>
-                <Link to={"/"}><img src={blackLogo} width={100} alt="" /></Link>
-              </div>
-              <div className={`${themeSwitch? "d-block" : "d-none"}`}>
-                <Link to={"/"}><img src={Logo} width={100} alt="" /></Link>
-              </div>
-              <div className="nav-input-parent d-flex align-items-center rounded-1 ps-2">
-                <IoMdSearch size={18} className="nav-icons" />
-                <input
-                  type="text"
-                  className="nav-input py-2 ps-2 pe-3 rounded-1"
-                  placeholder="Search..."
-                />
-              </div>
-            </div>
-            <div className="d-flex align-items-center gap-3 px-4">
-              <div
-                className="p-2 rounded-5 nav-hovering-bg d-flex align-items-center justify-content-center"
-                onClick={(e) => {
-                  e.stopPropagation();
-                  setAppBox(false);
-                  setNavCart(false);
-                  setNavNotification(false);
-                  setProfileBox(false);
-                  setFlagBox((prev) => !prev);
-                }}
-              >
-                <img
-                  src={selectedLanguage}
-                  alt=""
-                  className="flag-img rounded-3"
-                />
-              </div>
-              <div
-                onClick={(e) => {
-                  e.stopPropagation();
-                  setFlagBox(false);
-                  setNavCart(false);
-                  setNavNotification(false);
-                  setProfileBox(false);
-                  setAppBox((prev) => !prev);
-                }}
-                className="p-2 rounded-5 nav-hovering-bg d-flex align-items-center justify-content-center"
-              >
-                <CiGrid41 className="nav-icons" size={25} />
-              </div>
-              <div
-                className="p-2 rounded-5 nav-hovering-bg d-flex align-items-center justify-content-center position-relative"
-                onClick={(e) => {
-                  e.stopPropagation();
-                  setFlagBox(false);
-                  setAppBox(false);
-                  setNavNotification(false);
-                  setProfileBox(false);
-                  setNavCart((prev) => !prev);
-                }}
-              >
-                <IoBagOutline className="nav-icons" size={22} />
-                <div className="position-absolute shopping-number text-white rounded-3">
-                  {cart_data.length}
+            >
+              <div className="d-flex  align-items-center gap-5 nav-first-child px-4">
+                <div className={`${themeSwitch ? "d-none" : "d-block"}`}>
+                  <Link to={"/"}>
+                    <img src={blackLogo} width={100} alt="" />
+                  </Link>
+                </div>
+                <div className={`${themeSwitch ? "d-block" : "d-none"}`}>
+                  <Link to={"/"}>
+                    <img src={Logo} width={100} alt="" />
+                  </Link>
+                </div>
+                <div className="nav-input-parent d-flex align-items-center rounded-1 ps-2">
+                  <IoMdSearch size={18} className="nav-icons" />
+                  <input
+                    type="text"
+                    className="nav-input py-2 ps-2 pe-3 rounded-1"
+                    placeholder="Search..."
+                  />
                 </div>
               </div>
-              <div className="p-2 rounded-5 nav-hovering-bg d-flex align-items-center justify-content-center">
-                <MdFullscreen
-                  onClick={toggleFullScreen}
-                  className="nav-icons"
-                  size={29}
-                />
-              </div>
-              <div
-                onClick={toggleTheme}
-                className="p-2 rounded-5 nav-hovering-bg d-flex align-items-center justify-content-center"
-              >
-                <IoMoonOutline
-                  className={`nav-icons ${themeSwitch ? "d-none" : "d-block"}`}
-                  size={22}
-                />
-                <TiWeatherSunny
-                  className={`nav-icons ${themeSwitch ? "d-block" : "d-none"}`}
-                  size={22}
-                />
-              </div>
-              <div
-                className="p-2 rounded-5 nav-hovering-bg d-flex align-items-center justify-content-center position-relative"
-                onClick={(e) => {
-                  e.stopPropagation();
-                  setAppBox(false);
-                  setNavCart(false);
-                  setFlagBox(false);
-                  setProfileBox(false);
-                  setNavNotification((prev) => !prev);
-                }}
-              >
-                <FaRegBell className="nav-icons" size={22} />
-                <div className="position-absolute cart-number text-white rounded-3">
-                  2
+              <div className="d-flex align-items-center gap-3 px-4">
+                <div
+                  className="p-2 rounded-5 nav-hovering-bg d-flex align-items-center justify-content-center"
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    setAppBox(false);
+                    setNavCart(false);
+                    setNavNotification(false);
+                    setProfileBox(false);
+                    setFlagBox((prev) => !prev);
+                  }}
+                >
+                  <img
+                    src={selectedLanguage}
+                    alt=""
+                    className="flag-img rounded-3"
+                  />
                 </div>
-              </div>
-              {/* <div
+                <div
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    setFlagBox(false);
+                    setNavCart(false);
+                    setNavNotification(false);
+                    setProfileBox(false);
+                    setAppBox((prev) => !prev);
+                  }}
+                  className="p-2 rounded-5 nav-hovering-bg d-flex align-items-center justify-content-center"
+                >
+                  <CiGrid41 className="nav-icons" size={25} />
+                </div>
+                <div
+                  className="p-2 rounded-5 nav-hovering-bg d-flex align-items-center justify-content-center position-relative"
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    setFlagBox(false);
+                    setAppBox(false);
+                    setNavNotification(false);
+                    setProfileBox(false);
+                    setNavCart((prev) => !prev);
+                  }}
+                >
+                  <IoBagOutline className="nav-icons" size={22} />
+                  <div className="position-absolute shopping-number text-white rounded-3">
+                    {cart_data.length}
+                  </div>
+                </div>
+                <div className="p-2 rounded-5 nav-hovering-bg d-flex align-items-center justify-content-center">
+                  <MdFullscreen
+                    onClick={toggleFullScreen}
+                    className="nav-icons"
+                    size={29}
+                  />
+                </div>
+                <div
+                  onClick={toggleTheme}
+                  className="p-2 rounded-5 nav-hovering-bg d-flex align-items-center justify-content-center"
+                >
+                  <IoMoonOutline
+                    className={`nav-icons ${
+                      themeSwitch ? "d-none" : "d-block"
+                    }`}
+                    size={22}
+                  />
+                  <TiWeatherSunny
+                    className={`nav-icons ${
+                      themeSwitch ? "d-block" : "d-none"
+                    }`}
+                    size={22}
+                  />
+                </div>
+                <div
+                  className="p-2 rounded-5 nav-hovering-bg d-flex align-items-center justify-content-center position-relative"
+                  onClick={(e) => {
+                    e.stopPropagation();
+                    setAppBox(false);
+                    setNavCart(false);
+                    setFlagBox(false);
+                    setProfileBox(false);
+                    setNavNotification((prev) => !prev);
+                  }}
+                >
+                  <FaRegBell className="nav-icons" size={22} />
+                  <div className="position-absolute cart-number text-white rounded-3">
+                    2
+                  </div>
+                </div>
+                {/* <div
                 onClick={(e) => {
                   e.stopPropagation();
                   setAppBox(false);
@@ -416,22 +424,47 @@ const HorizontalNavbar = ({ toggleFullScreen, toggleTheme, themeSwitch }) => {
                   </p>
                 </div>
               </div> */}
-              <Link to={"/signin"}>
-                <button className="nav-login-btn">Login</button>
-              </Link>
+                <Link to={"/signin"}>
+                  <button className="nav-login-btn">Login</button>
+                </Link>
+              </div>
             </div>
           </div>
-       </div>
           <div
             className="d-flex container align-items-center gap-4 px-4 py-3 flex-wrap"
             style={{ color: "#8b8d9a" }}
           >
-            <div className="d-flex align-items-center" style={{ gap: "10px" }}>
+            <div
+              className="d-flex align-items-center"
+              type="button"
+              data-bs-toggle="dropdown"
+              aria-expanded="false"
+              style={{ gap: "10px" }}
+            >
               <RiDashboard2Line size={19} style={{ strokeWidth: 0.5 }} />
               <p className="mb-0" style={{ fontSize: "14.5px" }}>
                 Dashboard
               </p>
               <MdKeyboardArrowDown />
+              <div class="dropdown">
+                <ul class="dropdown-menu">
+                  <li>
+                    <a class="dropdown-item" href="#">
+                      Action
+                    </a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="#">
+                      Another action
+                    </a>
+                  </li>
+                  <li>
+                    <a class="dropdown-item" href="#">
+                      Something else here
+                    </a>
+                  </li>
+                </ul>
+              </div>
             </div>
             <div className="d-flex align-items-center" style={{ gap: "10px" }}>
               <CiGrid41 size={20} style={{ strokeWidth: 1 }} />
@@ -1041,8 +1074,8 @@ const HorizontalNavbar = ({ toggleFullScreen, toggleTheme, themeSwitch }) => {
               <img src={avater_1} width={34} className="rounded-5" alt="" />
             </div> */}
             <Link to={"/signin"}>
-                <button className="nav-login-btn">Login</button>
-              </Link>
+              <button className="nav-login-btn">Login</button>
+            </Link>
           </div>
         </div>
         <div className={`${flagBox ? "d-block" : "d-none"}`}>

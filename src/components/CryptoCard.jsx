@@ -10,8 +10,7 @@ import dash from "./../assets/dash.svg"
 import { HiDotsHorizontal } from "react-icons/hi";
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay } from "swiper/modules";
-import "swiper/css";
-import { useRef } from "react";
+import "swiper/css"
 
 const CryptoCard = () => {
     const data_no_3 = [

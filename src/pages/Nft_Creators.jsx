@@ -179,7 +179,7 @@ const Nft_Creators = () => {
                 Yesterday <MdOutlineKeyboardArrowDown />
               </button>
             </div>
-          </div>9
+          </div>
         </div>
         <div className="d-flex gap-4 flex-wrap px-4">
           {data_no_1.map((item) => {

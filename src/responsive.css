@@ -187,7 +187,7 @@
       .closing-deals-table tbody td {
         padding: 10px 12px;
       }
-      .projects-my-task-table, .liusvma, .mfajfa, .blog-sec1-p1, .fafjaf0a, .blog_sec1_p2, .mfajajvm, .nfafajoa, .uaafafoa, .naJFA9, .JFOAlmf, .fjamaafvna, .fghafaha, .amsfOAMF, .faf39JSO, .omfamaf9iwqks, .jaf33FJ, .flna, .kjfa1jf, .nft_item_sec-1_p1, .nft_item_sec-1_p2, .nft_item_sec-1_p2, .ajfoi32ikf, .afq014ka, .ajfajf19, .ajf94j, .afj09u1mfa, .a951afkj1, .jfak189rj, .apjfa81j, .ajf921jfa, .uarnafa, .iqprnsvaf, .qurvkaru, .utqjagaghhag, .aoiurnva9vn, .pahaajf, .shgy9s, .w-100-percent{
+      .projects-my-task-table, .liusvma, .mfajfa, .blog-sec1-p1, .fafjaf0a, .blog_sec1_p2, .mfajajvm, .nfafajoa, .uaafafoa, .naJFA9, .JFOAlmf, .fjamaafvna, .fghafaha, .amsfOAMF, .faf39JSO, .omfamaf9iwqks, .jaf33FJ, .flna, .kjfa1jf, .nft_item_sec-1_p1, .nft_item_sec-1_p2, .nft_item_sec-1_p2, .ajfoi32ikf, .afq014ka, .ajfajf19, .ajf94j, .afj09u1mfa, .a951afkj1, .jfak189rj, .apjfa81j, .ajf921jfa, .uarnafa, .iqprnsvaf, .qurvkaru, .utqjagaghhag, .aoiurnva9vn, .pahaajf, .shgy9s, .w-100-percent, .uaiiuv8qjf, .uatmavua8941{
         width: 100% !important;
       }
       .nav_scroll{
@@ -284,6 +284,12 @@
     flex-direction: column;
     gap: 10px;
    }
+   .uacakuakmvlauq, .afinvjaaiufaf{
+    width: 100%;
+   }
+   .uatmavua8941{
+    flex-direction: column;
+   }
 }
 @media(max-width:539px){
   .crm-box-1, .three-boxes-border{
@@ -348,7 +354,7 @@
     min-width:auto;
     font-size:13px;
   }
-  .aiurkafjaai, .aoitvnjajf, .auircmzuar, .crm-pages-s2-boxes, .fja, .ajfmvaairmf, .uiat81jr{
+  .aiurkafjaai, .aoitvnjajf, .auircmzuar, .crm-pages-s2-boxes, .fja, .ajfmvaairmf, .uiat81jr, .uapvkahif{
     width: 100%;
   }
  
@@ -367,6 +373,15 @@
   }
   .a295lkmv{
     text-wrap: nowrap;
+  }
+  .nvalk1489hvs{
+    flex-direction: column;
+  }
+  .uaiiuv8qjf{
+    width: 50% !important;
+  }
+  .video18jfaj{
+    width: 100%;
   }
 }
 @media(min-width: 992px) and (max-width: 1199px){
@@ -425,6 +440,9 @@
     margin-top: 20px;
     padding-bottom: 40px !important;
   }
+  .uatmavua8941{
+    width: 48.5%;
+  }
 }
 @media(min-width: 768px) and (max-width: 992px) {
   .crm-pages-s2-boxes{
@@ -441,10 +459,7 @@
   }
 }
 @media (max-width: 1200px){
-  .project-sec1-boxes{
-    width: 100%;
-  }
-  .oajfALKF{
+  .oajfALKF, .project-sec1-boxes{
     width: 100%;
   }
   .aiufafnafapj{
@@ -455,13 +470,7 @@
   .aoitjvk{
     flex-direction: column;
   }
-  .naJFA9{
-    width: 100%;
-  }
-  .uairkjvzjUF{
-    width: 100%;
-  }
-  .faf39JSO{
+  .naJFA9,  .my_currencies, .uairkjvzjUF, .faf39JSO, .trading_box{
     width: 100%;
   }
 }
@@ -471,6 +480,9 @@
   }
   .aoitvnjajf{
     width: 31%;
+  }
+  .afinvjaaiufaf{
+    width: 22.6%;
   }
 }
 @media(min-width:768px) and (max-width:1200px){
@@ -492,17 +504,45 @@
   .liotega{
     width: 47.7%;
   }
+  .uacakuakmvlauq{
+    width: 47.7%;
+  }
 }
 @media(max-width:1400px){
-  .uiotakjv, .nvjayujgk258{
+  .uiotakjv, .nvjayujgk258, .auptlnv0-arkv, .aygahv_af{
     width: 100%;
   }
   .njvahfua8fja{
     flex-direction: column-reverse;
   }
+
 }
 @media(min-width:768px) and (max-width:847px){
   .i0-ravjk{
     justify-content: center !important;
+  }
+}
+@media(min-width: 768px) and (max-width: 1400px){
+  .uapvkahif{
+    width: 48.5%;
+  }
+  .iafanmcu{
+    width: 100%;
+  }
+}
+@media(min-width:1400px) and (max-width:1496px){
+  .my_currencies{
+    width: 65.8%;
+  }
+  .trading_box{
+    width: 32%;
+  }
+  .iafanmcu{
+    width: 31.5%;
+  }
+}
+@media(min-width:576px) and (max-width: 992px){
+  .afinvjaaiufaf{
+    width: 47.7%;
   }
 }
