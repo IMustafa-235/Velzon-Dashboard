@@ -6,6 +6,9 @@
   font-family: "Poppins", sans-serif;
     transition: all ease 0.30s;
 }
+body *{
+  outline: none;
+}
 
 .light {
   --primary-f3f3f3: #f3f3f3;

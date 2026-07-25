@@ -9,7 +9,6 @@ const SettingsBtn = ({ themeSwitch, setThemeSwitch }) => {
   const { sidebarBgChange, setSidebarBgChange } = useContext(Sidebar_Context);
   const openOffcanvas = () => {
     const offcanvasElement = document.getElementById("layoutChangerBar");
-
     if (offcanvasElement) {
       const bsOffcanvas = Offcanvas.getOrCreateInstance(offcanvasElement);
 
@@ -19,7 +18,6 @@ const SettingsBtn = ({ themeSwitch, setThemeSwitch }) => {
   useEffect(() => {
     openOffcanvas();
   }, []);
-
   return (
     <div className="d-lg-block d-none">
       <div

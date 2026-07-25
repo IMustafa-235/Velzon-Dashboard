@@ -13,7 +13,6 @@ import { BsFillJournalBookmarkFill } from "react-icons/bs";
 import { FaBlog } from "react-icons/fa";
 
 const Sidebar = () => {
-  const location = useLocation();
   const { sidebar, setSidebar, sidebarBgChange } = useContext(Sidebar_Context);
   const sidebarData = [
     {
